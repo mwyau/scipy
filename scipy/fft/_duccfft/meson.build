@@ -31,7 +31,7 @@ duccfft_sources = [
 ]
 # Match the binding's ldbl_t dispatch.
 if cpp.sizeof('long double') != cpp.sizeof('double')
-  duccfft_sources += fs.copyfile('fft_inst_longdouble.cxx')
+  duccfft_sources += [fs.copyfile('fft_inst_longdouble.cxx')]
 endif
 
 py3.extension_module(
