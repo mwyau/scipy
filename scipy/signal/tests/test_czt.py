@@ -14,7 +14,9 @@ def check_czt(x):
     # Check that czt is the equivalent of normal fft
     y = fft(x)
     y1 = czt(x)
-    xp_assert_close(y1, y, rtol=1e-13)
+    # Cancellation can make individual coefficients small relative to the input.
+    atol = np.finfo(y.real.dtype).eps * np.sum(np.abs(x))
+    xp_assert_close(y1, y, rtol=1e-13, atol=atol)
 
     # Check that interpolated czt is the equivalent of normal fft
     y = fft(x, 100*len(x))
