@@ -1,4 +1,9 @@
 duccfft_args = []
+# Full debug information for the FFT templates can exhaust the address
+# space of 32-bit GCC. Retain line information without local variables.
+if host_machine.system() == 'linux' and host_machine.cpu_family() == 'x86' and cpp.get_id() == 'gcc' and get_option('debug')
+  duccfft_args += ['-g1']
+endif
 fft_deps = []
 if is_windows
   if is_mingw
