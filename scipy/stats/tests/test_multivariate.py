@@ -3845,7 +3845,9 @@ class TestMultivariateT:
                         [ 7.95506077, 16.53946426, 19.17725252]])
         df = 1.9559939787727658
         dist = stats.multivariate_t(shape=cov, df=df)
-        res = dist.cdf([0, 0, 0], random_state=rng)
+        # Use sufficient integration points for the comparison, independent
+        # of the lattice selected by CBC and the randomized shifts.
+        res = dist.cdf([0, 0, 0], maxpts=12000, random_state=rng)
         ref = 0.2523
         assert_allclose(res, ref, rtol=1e-3)
 

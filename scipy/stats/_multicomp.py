@@ -105,12 +105,15 @@ class DunnettResult:
         """
         alpha = 1 - confidence_level
 
+        # Confidence limits require inverting an approximate CDF. Reduce
+        # integration noise in this objective without changing the default
+        # budget for standalone p-values or multivariate t CDF evaluations.
         def pvalue_from_stat(statistic):
             statistic = np.array(statistic)
             sf = _pvalue_dunnett(
                 rho=self._rho, df=self._df,
                 statistic=statistic, alternative=self._alternative,
-                rng=self._rng
+                rng=self._rng, maxpts=8000 * len(self._rho)
             )
             return abs(sf - alpha)/alpha
 
@@ -437,7 +440,7 @@ def _statistic_dunnett(
 def _pvalue_dunnett(
     rho: np.ndarray, df: int, statistic: np.ndarray,
     alternative: Literal['two-sided', 'less', 'greater'],
-    rng: SeedType = None
+    rng: SeedType = None, maxpts: int | None = None
 ) -> np.ndarray:
     """pvalue from the multivariate t-distribution.
 
@@ -448,10 +451,10 @@ def _pvalue_dunnett(
     mvt = multivariate_t(shape=rho, df=df, seed=rng)
     if alternative == "two-sided":
         statistic = abs(statistic)
-        pvalue = 1 - mvt.cdf(statistic, lower_limit=-statistic)
+        pvalue = 1 - mvt.cdf(statistic, maxpts=maxpts, lower_limit=-statistic)
     elif alternative == "greater":
-        pvalue = 1 - mvt.cdf(statistic, lower_limit=-np.inf)
+        pvalue = 1 - mvt.cdf(statistic, maxpts=maxpts, lower_limit=-np.inf)
     else:
-        pvalue = 1 - mvt.cdf(np.inf, lower_limit=statistic)
+        pvalue = 1 - mvt.cdf(np.inf, maxpts=maxpts, lower_limit=statistic)
 
     return np.atleast_1d(pvalue)

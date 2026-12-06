@@ -323,6 +323,16 @@ class TestDunnett:
         ci_ = res.confidence_interval(confidence_level=0.95)
         assert ci_ is ci
 
+    @pytest.mark.parametrize("seed", [0, 1, 2, 3, 4])
+    def test_confidence_interval_integration_accuracy(self, seed):
+        case = self.case_2
+        res = stats.dunnett(*case["samples"], control=case["control"],
+                            rng=np.random.default_rng(seed))
+        ci = res.confidence_interval()
+        # Independent conditional-normal and chi-square quadrature for
+        # the common-control multivariate t probability gives this bound.
+        assert_allclose(ci.low[0], 0.7512095891, rtol=5e-3)
+
     @pytest.mark.parametrize('alternative', ["two-sided", "less", "greater"])
     def test_str(self, alternative):
         rng = np.random.default_rng(189117774084579816190295271136455278291)
