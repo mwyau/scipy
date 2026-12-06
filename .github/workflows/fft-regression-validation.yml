@@ -1,0 +1,142 @@
+name: FFT and statistical regression validation
+
+on:
+  push:
+    branches: ['chatgpt/fft-validation']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  NUMERICAL_COMMITS: 'd89fc03716631b7a8d84e679c5eb7dd3cae60ae7 c1575a23fe96abaaf6534af16b6717f673eb30ec 162e6e91f734764985630e8be2adb20a75306989'
+
+jobs:
+  linux:
+    name: Linux (${{ matrix.name }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: baseline
+            ref: '382e692c10008058903bc954c5f89cb8880fc8a3'
+            full: false
+            build_commits: ''
+          - name: updated
+            ref: 'e6d9afbd91f05015d6ef1152e2d0386a53107188'
+            full: true
+            build_commits: ''
+          - name: split-instantiations
+            ref: 'e6d9afbd91f05015d6ef1152e2d0386a53107188'
+            full: false
+            build_commits: 'd7e9d36cbdac3558d85b8e4022ce10eb7f19c12e ae11ce41375a5abd35b5810b89f1167e27baacd2'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: ${{ matrix.ref }}
+          submodules: recursive
+          persist-credentials: false
+      - name: Apply independent fixes
+        env:
+          BUILD_COMMITS: ${{ matrix.build_commits }}
+        run: |
+          set -euxo pipefail
+          git fetch --no-tags --depth=2 origin $NUMERICAL_COMMITS $BUILD_COMMITS
+          git -c user.name=CI -c user.email=ci@example.invalid cherry-pick --no-commit $NUMERICAL_COMMITS $BUILD_COMMITS
+          git diff --cached --stat
+          grep '^COMMIT_HASH=' tools/vendoring/vendor_duccfft.sh
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gfortran pkg-config libopenblas-dev liblapack-dev
+          python -m pip install --upgrade pip
+          python -m pip install --group build --group dev-cli --group test-core --group openblas32
+      - name: Build and inspect compiled extension
+        run: |
+          spin build --with-scipy-openblas=32 -j2
+          spin python -c 'import scipy; from scipy.fft._duccfft import pyduccfft; print(scipy.__version__, scipy.__file__, pyduccfft.__file__)'
+      - name: Focused tests (including slow)
+        run: |
+          spin test --no-build -j2 -m full -- scipy/signal/tests/test_czt.py scipy/stats/tests/test_multivariate.py scipy/stats/tests/test_multicomp.py scipy/fft/_duccfft/tests/test_basic.py scipy/fftpack/tests/test_basic.py
+      - name: Full fast SciPy suite
+        if: matrix.full
+        run: spin test --no-build -j2 -- --durations=10
+
+  macos:
+    name: macOS ARM64 Accelerate
+    runs-on: macos-15
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 'e6d9afbd91f05015d6ef1152e2d0386a53107188'
+          submodules: recursive
+          persist-credentials: false
+      - name: Apply independent numerical fixes
+        run: |
+          set -euxo pipefail
+          git fetch --no-tags --depth=2 origin $NUMERICAL_COMMITS
+          git -c user.name=CI -c user.email=ci@example.invalid cherry-pick --no-commit $NUMERICAL_COMMITS
+          grep '^COMMIT_HASH=' tools/vendoring/vendor_duccfft.sh
+      - uses: prefix-dev/setup-pixi@d3f436a425481402e6a95a1d1fc10331c708cd9e
+        with:
+          pixi-version: v0.85.0
+          cache: false
+          environments: accelerate-lp64
+      - name: Test SciPy
+        run: pixi run test-accelerate-lp64 -m full -- -k "not mpmath"
+
+  i686:
+    name: i686 (${{ matrix.name }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: reduced-debug
+            commits: '4c27fe3b0fc521ea9c3ac1d529db0fccc708f5af'
+          - name: full-debug-split
+            commits: 'd7e9d36cbdac3558d85b8e4022ce10eb7f19c12e ae11ce41375a5abd35b5810b89f1167e27baacd2'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 'e6d9afbd91f05015d6ef1152e2d0386a53107188'
+          submodules: recursive
+          persist-credentials: false
+      - name: Apply independent fixes
+        env:
+          BUILD_COMMITS: ${{ matrix.commits }}
+        run: |
+          set -euxo pipefail
+          git fetch --no-tags --depth=2 origin $NUMERICAL_COMMITS $BUILD_COMMITS
+          git -c user.name=CI -c user.email=ci@example.invalid cherry-pick --no-commit $NUMERICAL_COMMITS $BUILD_COMMITS
+          git diff --cached --stat
+          grep '^COMMIT_HASH=' tools/vendoring/vendor_duccfft.sh
+      - name: Native i686 build and tests
+        run: |
+          set -euxo pipefail
+          image=quay.io/pypa/manylinux_2_34_i686@sha256:d8ad4f715da35294d3775ae236f8a8bb6d1a192969d8bd802dd3d2051c21063e
+          docker pull "$image"
+          docker run --rm --security-opt seccomp=unconfined -v "$(pwd):/scipy" --platform=linux/i386 "$image" /bin/bash -c '
+            set -euxo pipefail
+            cd /scipy
+            uname -a
+            python3.12 -m venv test
+            source test/bin/activate
+            python -m pip install --upgrade pip
+            python -m pip install --group build --group dev-cli --group test-core --group openblas32
+            python -m pip install mpmath
+            python -m pip install numpy==2.0.0 -Cbuild-dir=numpy-builddir
+            spin build --with-scipy-openblas=32 -j2
+            python -c "import json; from pathlib import Path; data = json.loads(Path(\"build/compile_commands.json\").read_text()); print([x for x in data if \"pyduccfft.cxx\" in x.get(\"file\", \"\") or \"fft_inst_\" in x.get(\"file\", \"\")])"
+            spin python -c "import scipy; from scipy.fft._duccfft import pyduccfft; print(scipy.__version__, scipy.__file__, pyduccfft.__file__)"
+            spin test --no-build -j2 -- scipy/fft scipy/fftpack scipy/signal/tests/test_czt.py scipy/stats/tests/test_multicomp.py scipy/stats/tests/test_multivariate.py
+          '
