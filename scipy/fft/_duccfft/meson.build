@@ -22,10 +22,21 @@ else
   endif
 endif
 
+# Compile each precision separately to bound peak compiler memory.
+# Copy C++ sources for reproducibility with Clang<23.1.0 (llvm/llvm-project#194542).
+duccfft_sources = [
+  fs.copyfile('pyduccfft.cxx'),
+  fs.copyfile('fft_inst_float.cxx'),
+  fs.copyfile('fft_inst_double.cxx'),
+]
+# Match the binding's ldbl_t dispatch.
+if cpp.sizeof('long double') != cpp.sizeof('double')
+  duccfft_sources += fs.copyfile('fft_inst_longdouble.cxx')
+endif
+
 py3.extension_module(
     'pyduccfft',
-    # copy for reproducibility with Clang<23.1.0 (fix is llvm/llvm-project#194542)
-    fs.copyfile('pyduccfft.cxx'),
+    duccfft_sources,
     cpp_args: duccfft_args,
     dependencies: [fft_deps, pybind11_dep, duccfft_dep],
     link_args: version_link_args,
