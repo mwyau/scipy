@@ -61,7 +61,7 @@ jobs:
       - name: Build and inspect compiled extension
         run: |
           spin build --with-scipy-openblas=32 -j2
-          spin python -c 'import scipy; from scipy.fft._duccfft import pyduccfft; print(scipy.__version__, scipy.__file__, pyduccfft.__file__)'
+          spin python -- -c 'import scipy; from scipy.fft._duccfft import pyduccfft; print(scipy.__version__, scipy.__file__, pyduccfft.__file__)'
       - name: Focused tests (including slow)
         run: |
           spin test --no-build -j2 -m full -- scipy/signal/tests/test_czt.py scipy/stats/tests/test_multivariate.py scipy/stats/tests/test_multicomp.py scipy/fft/_duccfft/tests/test_basic.py scipy/fftpack/tests/test_basic.py
@@ -137,6 +137,6 @@ jobs:
             python -m pip install numpy==2.0.0 -Cbuild-dir=numpy-builddir
             spin build --with-scipy-openblas=32 -j2
             python -c "import json; from pathlib import Path; data = json.loads(Path(\"build/compile_commands.json\").read_text()); print([x for x in data if \"pyduccfft.cxx\" in x.get(\"file\", \"\") or \"fft_inst_\" in x.get(\"file\", \"\")])"
-            spin python -c "import scipy; from scipy.fft._duccfft import pyduccfft; print(scipy.__version__, scipy.__file__, pyduccfft.__file__)"
+            spin python -- -c "import scipy; from scipy.fft._duccfft import pyduccfft; print(scipy.__version__, scipy.__file__, pyduccfft.__file__)"
             spin test --no-build -j2 -- scipy/fft scipy/fftpack scipy/signal/tests/test_czt.py scipy/stats/tests/test_multicomp.py scipy/stats/tests/test_multivariate.py
           '
