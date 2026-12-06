@@ -1,0 +1,385 @@
+[
+  {
+    "job_id": 145300438824,
+    "name": "Oldest GCC & pydata/sparse, full, py3.12/npMin, pip+pytest",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041576/job/145300438824",
+    "log_excerpt": [
+      "2026-12-04T19:26:56.2865474Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:44:39.3319558Z =========================== short test summary info ============================",
+      "2026-12-04T19:44:39.3320432Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300438802,
+    "name": "free-threaded (pytest-run-parallel)",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041576/job/145300438802",
+    "log_excerpt": [
+      "2026-12-04T19:26:43.5820977Z HEAD is now at e6d9afbd Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T20:12:20.3601449Z E        [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T20:12:20.3612607Z =========================== short test summary info ============================"
+    ]
+  },
+  {
+    "job_id": 145300438745,
+    "name": "32-bit, fast, py3.12/npMin, spin",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041576/job/145300438745",
+    "log_excerpt": [
+      "2026-12-04T19:26:12.3946677Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:50:40.9932553Z virtual memory exhausted: Cannot allocate memory"
+    ]
+  },
+  {
+    "job_id": 145300438736,
+    "name": "aarch64, fast, fail slow, py3.12/npAny, spin",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041576/job/145300438736",
+    "log_excerpt": [
+      "2026-12-04T19:24:00.6311972Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:43:20.0461747Z E        [0]: 0.7411062282100058 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:43:20.0544580Z =========================== short test summary info ============================",
+      "2026-12-04T19:43:20.0545180Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300438683,
+    "name": "free-threaded",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041576/job/145300438683",
+    "log_excerpt": [
+      "2026-12-04T19:23:14.4885008Z HEAD is now at e6d9afbd Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:45:43.8361241Z E        [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:45:43.8381730Z =========================== short test summary info ============================",
+      "2026-12-04T19:45:43.8382188Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300438678,
+    "name": "Editable install, fast, py3.12/npAny, spin",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041576/job/145300438678",
+    "log_excerpt": [
+      "2026-12-04T19:25:18.6708368Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:35:43.9804304Z E        [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:35:43.9817807Z =========================== short test summary info ============================",
+      "2026-12-04T19:35:43.9818639Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: ",
+      "2026-12-04T19:35:43.9820034Z  [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)"
+    ]
+  },
+  {
+    "job_id": 145300438642,
+    "name": "Prerelease deps & coverage report, full, py3.12/npMin & py3.13/npPre, spin, SCIPY_ARRAY_API=1 (3.12)",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041576/job/145300438642",
+    "log_excerpt": [
+      "2026-12-04T19:22:06.7297473Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:46:33.6235879Z =========================== short test summary info ============================",
+      "2026-12-04T19:46:33.6237036Z FAILED scipy/optimize/tests/test_linprog.py::TestLinprogIPSparse::test_bug_6139 - AssertionError: linprog status 4, message: The solution does not satisfy the constraints within the required tolerance of 3.16E-04, yet no errors were raised and there is no certificate of infeasibility or unboundedness. Check whether the slack and constraint residuals are acceptable; if not, consider enabling presolve, adjusting the tolerance option(s), and/or using a different method. Please consider submitting a bug report.",
+      "2026-12-04T19:46:33.6238853Z FAILED scipy/optimize/tests/test_linprog.py::TestLinprogIPSparsePresolve::test_bug_6139 - AssertionError: linprog status 4, message: The solution does not satisfy the constraints within the required tolerance of 3.16E-04, yet no errors were raised and there is no certificate of infeasibility or unboundedness. Check whether the slack and constraint residuals are acceptable; if not, consider enabling presolve, adjusting the tolerance option(s), and/or using a different method. Please consider submitting a bug report.",
+      "2026-12-04T19:46:33.6240074Z FAILED scipy/signal/tests/test_czt.py::test_1D - AssertionError: ",
+      "2026-12-04T19:46:33.6243084Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: ",
+      "2026-12-04T19:46:33.6244651Z FAILED scipy/stats/tests/test_multivariate.py::TestMultivariateT::test_against_matlab - AssertionError: ",
+      "2026-12-04T19:46:30.6618350Z E           Max absolute difference among violations: 0.00063925",
+      "2026-12-04T19:46:33.6245282Z Max absolute difference among violations: 0.00063925"
+    ]
+  },
+  {
+    "job_id": 145300438614,
+    "name": "pyrefly (py3.12) & dev deps (py3.15), fast, spin (3.15-dev, false)",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041576/job/145300438614",
+    "log_excerpt": [
+      "2026-12-04T19:23:41.4952609Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:35:29.4991054Z E        [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:35:29.5003952Z =========================== short test summary info ============================",
+      "2026-12-04T19:35:29.5004423Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: ",
+      "2026-12-04T19:35:29.5005462Z  [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)"
+    ]
+  },
+  {
+    "job_id": 145300438568,
+    "name": "pyrefly (py3.12) & dev deps (py3.15), fast, spin (3.12, false)",
+    "conclusion": "cancelled",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041576/job/145300438568",
+    "log_excerpt": []
+  },
+  {
+    "job_id": 145300438550,
+    "name": "Python-debug & ATLAS & sdist+wheel, fast, py3.12/npMin, pip+pytest",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041576/job/145300438550",
+    "log_excerpt": [
+      "2026-12-04T19:21:16.7517539Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:48:14.1863584Z E        [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:48:14.1875673Z =========================== short test summary info ============================",
+      "2026-12-04T19:48:14.1876062Z FAILED ../stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300388228,
+    "name": "MKL ILP64 (cython-blas LP64)",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407042207/job/145300388228",
+    "log_excerpt": [
+      "2026-12-04T19:20:53.1777081Z HEAD is now at e6d9afbd91 Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:53:13.5239310Z E        [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:53:13.5248065Z =========================== short test summary info ============================",
+      "2026-12-04T19:53:13.5255163Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300388029,
+    "name": "scipy-openblas ILP64",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407042207/job/145300388029",
+    "log_excerpt": [
+      "2026-12-04T19:19:50.8880642Z HEAD is now at e6d9afbd91 Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:42:22.7189894Z =========================== short test summary info ============================",
+      "2026-12-04T19:42:22.7197702Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300387982,
+    "name": "MKL LP64",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407042207/job/145300387982",
+    "log_excerpt": [
+      "2026-12-04T19:19:43.6271077Z HEAD is now at e6d9afbd91 Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:51:52.2547658Z =========================== short test summary info ============================",
+      "2026-12-04T19:51:52.2555042Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300387890,
+    "name": "MKL ILP64 (cython-blas ILP64)",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407042207/job/145300387890",
+    "log_excerpt": [
+      "2026-12-04T19:19:43.1399171Z HEAD is now at e6d9afbd91 Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:49:13.1831230Z =========================== short test summary info ============================",
+      "2026-12-04T19:49:13.1838477Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300357874,
+    "name": "test",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041733/job/145300357874",
+    "log_excerpt": [
+      "2026-12-04T19:19:27.3165184Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:37:55.4931727Z E        [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:37:55.4937863Z =========================== short test summary info ============================",
+      "2026-12-04T19:37:55.4938409Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300354822,
+    "name": "Accelerate, full, py3.14/npAny, spin (accelerate-lp64)",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041595/job/145300354822",
+    "log_excerpt": [
+      "2026-12-04T21:20:33.4824910Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T21:42:55.5442610Z =========================== short test summary info ============================",
+      "2026-12-04T21:42:55.5490600Z FAILED scipy/signal/tests/test_czt.py::test_1D - AssertionError: ",
+      "2026-12-04T21:42:55.5495480Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300354812,
+    "name": "Accelerate, full, py3.14/npAny, spin (accelerate-ilp64)",
+    "conclusion": "cancelled",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041595/job/145300354812",
+    "log_excerpt": []
+  },
+  {
+    "job_id": 145300354804,
+    "name": "Conda & umfpack/scikit-sparse, fast, py3.12/npAny, spin",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041595/job/145300354804",
+    "log_excerpt": [
+      "2026-12-04T20:24:22.5883460Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T20:34:29.6193760Z =========================== short test summary info ============================",
+      "2026-12-04T20:34:29.6214930Z FAILED scipy/signal/tests/test_czt.py::test_1D - AssertionError: ",
+      "2026-12-04T20:34:29.6219750Z FAILED scipy/stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300354745,
+    "name": "Test under AddressSanitizer",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041595/job/145300354745",
+    "log_excerpt": [
+      "2026-12-04T21:29:07.7067090Z HEAD is now at e6d9afbd Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T22:30:43.6780640Z E        [75]: (0.05287290119503526+0.03583275559636292j) (ACTUAL), (0.052872901195041955+0.035832755596364396j) (DESIRED)",
+      "2026-12-04T22:30:43.7139500Z E        [0]: 0.7411062282100058 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T22:30:43.7183730Z  [75]: (0.05287290119503526+0.03583275559636292j) (ACTUAL), (0.052872901195041955+0.035832755596364396j) (DESIRED)",
+      "2026-12-04T22:30:43.7197150Z  [0]: 0.7411062282100058 (ACTUAL), 0.7529028025053 (DESIRED)"
+    ]
+  },
+  {
+    "job_id": 145300350945,
+    "name": "BLD > cp312-manylinux-aarch64-",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041921/job/145300350945",
+    "log_excerpt": [
+      "2026-12-04T19:19:29.1681749Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:38:57.2665685Z E    [0]: 0.7411062282100058 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:38:59.7755755Z =========================== short test summary info ============================",
+      "2026-12-04T19:38:59.7756257Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2]"
+    ]
+  },
+  {
+    "job_id": 145300350871,
+    "name": "BLD > cp312-macosx-x86_64-openblas",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041921/job/145300350871",
+    "log_excerpt": [
+      "2026-12-05T00:37:43.4912360Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-05T01:09:13.7823130Z =========================== short test summary info ============================",
+      "2026-12-05T01:09:13.7824250Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300350830,
+    "name": "BLD > cp312-macosx-arm64-accelerate",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041921/job/145300350830",
+    "log_excerpt": [
+      "2026-12-05T01:26:49.4020120Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-05T01:44:12.5374150Z E    [0]: 0.7411062282100058 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-05T01:44:15.7585230Z =========================== short test summary info ============================",
+      "2026-12-05T01:44:15.7585770Z FAILED signal/tests/test_czt.py::test_1D - AssertionError: ",
+      "2026-12-05T01:44:15.7594480Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300350824,
+    "name": "BLD > cp312-win-ARM64-",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041921/job/145300350824",
+    "log_excerpt": [
+      "2026-12-04T19:19:33.6540536Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:38:31.3108101Z =========================== short test summary info ===========================",
+      "2026-12-04T19:38:31.3108658Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300350812,
+    "name": "BLD > cp312-manylinux-x86_64-",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041921/job/145300350812",
+    "log_excerpt": [
+      "2026-12-04T19:19:27.3379926Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:36:34.9864429Z E    [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:36:39.9353327Z =========================== short test summary info ============================",
+      "2026-12-04T19:36:39.9353815Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2]"
+    ]
+  },
+  {
+    "job_id": 145300350786,
+    "name": "BLD > cp312-macosx-x86_64-accelerate",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041921/job/145300350786",
+    "log_excerpt": [
+      "2026-12-04T23:43:48.7380290Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-05T00:13:18.5034540Z =========================== short test summary info ============================",
+      "2026-12-05T00:13:18.5035740Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300350781,
+    "name": "BLD > cp312-musllinux-aarch64-",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041921/job/145300350781",
+    "log_excerpt": [
+      "2026-12-04T19:19:27.7940700Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:33:35.6729759Z =========================== short test summary info ============================",
+      "2026-12-04T19:33:35.6730040Z FAILED signal/tests/test_czt.py::test_1D - AssertionError: ",
+      "2026-12-04T19:33:35.6730410Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2]"
+    ]
+  },
+  {
+    "job_id": 145300350725,
+    "name": "BLD > cp312-macosx-arm64-openblas",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041921/job/145300350725",
+    "log_excerpt": [
+      "2026-12-05T00:33:29.6211200Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-05T00:45:08.9416690Z =========================== short test summary info ============================",
+      "2026-12-05T00:45:08.9417160Z FAILED signal/tests/test_czt.py::test_1D - AssertionError: ",
+      "2026-12-05T00:45:08.9423060Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300350715,
+    "name": "BLD > cp312-win-AMD64-",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041921/job/145300350715",
+    "log_excerpt": [
+      "2026-12-04T19:19:35.1999801Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:39:36.8014239Z E    [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:39:41.9360654Z =========================== short test summary info ===========================",
+      "2026-12-04T19:39:41.9361153Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300350690,
+    "name": "BLD > cp312-musllinux-x86_64-",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041921/job/145300350690",
+    "log_excerpt": [
+      "2026-12-04T19:19:31.5933202Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:40:01.2175314Z E    [0]: 0.7411062282100094 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:40:04.0259025Z =========================== short test summary info ============================",
+      "2026-12-04T19:40:04.0259404Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2]"
+    ]
+  },
+  {
+    "job_id": 145300344856,
+    "name": "Build & test SciPy for Pyodide",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041932/job/145300344856",
+    "log_excerpt": [
+      "2026-12-04T19:19:26.1059375Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:49:39.7021693Z stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] FAILED [ 95%]",
+      "2026-12-04T19:50:51.2761456Z =========================== short test summary info ============================",
+      "2026-12-04T19:50:51.4432409Z FAILED stats/tests/test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300343778,
+    "name": "fast, py3.12/npAny, spin (Win-ARM64), no pythran",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041768/job/145300343778",
+    "log_excerpt": [
+      "2026-12-04T19:19:31.9357869Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:34:35.5695414Z E        [0]: 0.7411062282100058 (ACTUAL), 0.7529028025053 (DESIRED)",
+      "2026-12-04T19:34:35.5729422Z =========================== short test summary info ===========================",
+      "2026-12-04T19:34:35.5730011Z FAILED scipy\\stats\\tests\\test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300343696,
+    "name": "fast, py3.12/npAny, spin",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041768/job/145300343696",
+    "log_excerpt": [
+      "2026-12-04T19:19:42.9841714Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T19:57:49.2315142Z =========================== short test summary info ===========================",
+      "2026-12-04T19:57:49.2315766Z FAILED scipy\\stats\\tests\\test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  },
+  {
+    "job_id": 145300343687,
+    "name": "full, py3.12/npMin, spin",
+    "conclusion": "failure",
+    "url": "https://github.com/scipy/scipy/actions/runs/47407041768/job/145300343687",
+    "log_excerpt": [
+      "2026-12-04T19:19:30.4163041Z HEAD is now at e6d9afb Merge af72e97dc93714a5ceccba466d9253d3e5a8e236 into 5d9605d01d086dbaa1f41f48636f39adabca85af",
+      "2026-12-04T20:00:07.3049278Z =========================== short test summary info ===========================",
+      "2026-12-04T20:00:07.3050175Z FAILED scipy\\stats\\tests\\test_multicomp.py::TestDunnett::test_against_R_multicomp_glht[two-sided-case2] - AssertionError: "
+    ]
+  }
+]

@@ -1,0 +1,298 @@
+{
+  "scipy_file": "/home/albert/pr26979-evidence/install-ci-base/lib/python3.12/site-packages/scipy/__init__.py",
+  "fft_extension": "/home/albert/pr26979-evidence/install-ci-base/lib/python3.12/site-packages/scipy/fft/_duccfft/pyduccfft.cpython-312-x86_64-linux-gnu.so",
+  "numpy": "2.5.5",
+  "seed": 189117774084579816190295271136455278291,
+  "pvalue": [
+    0.03659780280731906,
+    0.8964792049625828,
+    0.4091472194052853
+  ],
+  "rng_before_ci": "4778743ee0a5f4c1a78459e2f55f8518831ced6842c6849b1dde102dcb79b214",
+  "lower": [
+    0.7501090635096048,
+    -8.249890936490395,
+    -15.249890936490395
+  ],
+  "upper": [
+    21.249890936490395,
+    12.249890936490395,
+    5.249890936490395
+  ],
+  "r_reference_lower": [
+    0.7529028025053,
+    -8.2470971974947,
+    -15.2470971974947
+  ],
+  "fft_profile_positive_control": [
+    [
+      "scipy.fft._duccfft.pyduccfft",
+      "pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1.c2c"
+    ]
+  ],
+  "fft_calls_during_dunnett": [
+    [
+      "scipy.fft._backend",
+      "__ua_function__"
+    ],
+    [
+      "scipy.fft._basic_backend",
+      "_execute_1D"
+    ],
+    [
+      "scipy.fft._basic_backend",
+      "fft"
+    ],
+    [
+      "scipy.fft._basic_backend",
+      "ifft"
+    ],
+    [
+      "scipy.fft._duccfft.basic",
+      "c2c"
+    ],
+    [
+      "scipy.fft._duccfft.helper",
+      "_asfarray"
+    ],
+    [
+      "scipy.fft._duccfft.helper",
+      "_datacopied"
+    ],
+    [
+      "scipy.fft._duccfft.helper",
+      "_normalization"
+    ],
+    [
+      "scipy.fft._duccfft.helper",
+      "_workers"
+    ],
+    [
+      "scipy.fft._duccfft.pyduccfft",
+      "pybind11_detail_function_record_v1_system_libstdcpp_gxx_abi_1xxx_use_cxx11_abi_1.c2c"
+    ]
+  ],
+  "observed_stats_calls": [
+    [
+      "scipy.optimize._optimize",
+      "_check_unknown_options"
+    ],
+    [
+      "scipy.optimize._optimize",
+      "_minimize_scalar_brent"
+    ],
+    [
+      "scipy.optimize._optimize",
+      "_recover_from_bracket_error"
+    ],
+    [
+      "scipy.optimize._optimize",
+      "bracket"
+    ],
+    [
+      "scipy.optimize._optimize",
+      "get_bracket_info"
+    ],
+    [
+      "scipy.optimize._optimize",
+      "get_result"
+    ],
+    [
+      "scipy.optimize._optimize",
+      "optimize"
+    ],
+    [
+      "scipy.optimize._optimize",
+      "set_bracket"
+    ],
+    [
+      "scipy.stats._multicomp",
+      "_allowance"
+    ],
+    [
+      "scipy.stats._multicomp",
+      "_iv_dunnett"
+    ],
+    [
+      "scipy.stats._multicomp",
+      "_params_dunnett"
+    ],
+    [
+      "scipy.stats._multicomp",
+      "_pvalue_dunnett"
+    ],
+    [
+      "scipy.stats._multicomp",
+      "_statistic_dunnett"
+    ],
+    [
+      "scipy.stats._multicomp",
+      "confidence_interval"
+    ],
+    [
+      "scipy.stats._multicomp",
+      "dunnett"
+    ],
+    [
+      "scipy.stats._multicomp",
+      "pvalue_from_stat"
+    ],
+    [
+      "scipy.stats._multivariate",
+      "_cdf"
+    ],
+    [
+      "scipy.stats._multivariate",
+      "_eigvalsh_to_eps"
+    ],
+    [
+      "scipy.stats._multivariate",
+      "_pinv_1d"
+    ],
+    [
+      "scipy.stats._multivariate",
+      "_process_parameters"
+    ],
+    [
+      "scipy.stats._multivariate",
+      "_process_quantiles"
+    ],
+    [
+      "scipy.stats._multivariate",
+      "_squeeze_output"
+    ],
+    [
+      "scipy.stats._multivariate",
+      "cdf"
+    ],
+    [
+      "scipy.stats._multivariate",
+      "func1d"
+    ],
+    [
+      "scipy.stats._qmvnt",
+      "_cbc_lattice"
+    ],
+    [
+      "scipy.stats._qmvnt",
+      "_factorize_int"
+    ],
+    [
+      "scipy.stats._qmvnt",
+      "_permuted_cholesky"
+    ],
+    [
+      "scipy.stats._qmvnt",
+      "_primitive_root"
+    ],
+    [
+      "scipy.stats._qmvnt",
+      "_qmvt"
+    ],
+    [
+      "scipy.stats._qmvnt",
+      "_swap_slices"
+    ]
+  ],
+  "original_brent": {
+    "x": 2.8799707264130117,
+    "relative_residual": 0.0012709644644459661,
+    "nfev": 18
+  },
+  "original_objective_samples": [
+    [
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.6436849661725392
+    ],
+    [
+      2.6180339999999998,
+      0.07382191159753859
+    ],
+    [
+      113.70109703116998,
+      0.0
+    ],
+    [
+      45.04798725376388,
+      0.0
+    ],
+    [
+      18.824833524527172,
+      1.6198153929281034e-13
+    ],
+    [
+      8.808480387185545,
+      1.8302403175352033e-05
+    ],
+    [
+      4.9825740447277145,
+      0.0027195778232557144
+    ],
+    [
+      3.5212079027244663,
+      0.019531509633986643
+    ],
+    [
+      2.000000025156,
+      0.1828603201845459
+    ],
+    [
+      2.9630157229280534,
+      0.04428469236623822
+    ],
+    [
+      3.035300426435727,
+      0.03964752906244107
+    ],
+    [
+      2.884408036438457,
+      0.049656259821060256
+    ],
+    [
+      2.782662211236205,
+      0.05772471075142671
+    ],
+    [
+      2.8799707264130117,
+      0.05006354822322234
+    ],
+    [
+      2.842802182104988,
+      0.05282137048624114
+    ],
+    [
+      2.872625019048577,
+      0.050626748839882385
+    ],
+    [
+      2.8770907556765986,
+      0.05034184452759871
+    ]
+  ],
+  "exact_tail_probability_at_original_t": 0.049977110574394856,
+  "quadrature_critical_value_by_order": {
+    "32": 2.8796622432296575,
+    "64": 2.8796615192635278,
+    "128": 2.879661505418963
+  },
+  "quadrature_only_brent": {
+    "x": 2.8797746930518846,
+    "relative_residual": 0.00016759426893317428,
+    "nfev": 20
+  },
+  "quadrature_only_brent_lower": [
+    0.7508067513551921,
+    -8.249193248644808,
+    -15.249193248644808
+  ],
+  "quadrature_only_brent_agrees_with_r": true,
+  "critical_root_direct_lower": [
+    0.751209589093147,
+    -8.248790410906853,
+    -15.248790410906853
+  ]
+}

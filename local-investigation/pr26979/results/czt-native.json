@@ -1,0 +1,690 @@
+{
+  "ci-base": {
+    "numpy": "2.5.5",
+    "precision_delta": 1.2710471884205525e-79,
+    "version": "2.0.0.dev0+git20261204.5d9605d",
+    "file": "/home/albert/pr26979-evidence/install-ci-base/lib/python3.12/site-packages/scipy/__init__.py",
+    "extension": "/home/albert/pr26979-evidence/install-ci-base/lib/python3.12/site-packages/scipy/fft/_duccfft/pyduccfft.cpython-312-x86_64-linux-gnu.so",
+    "czt_nfft": 224,
+    "zoom_nfft": 224,
+    "czt_vs_fft_max_relative_bin": 75,
+    "czt_vs_fft_violations": [],
+    "outputs": {
+      "fft": {
+        "bin_75": {
+          "value": [
+            0.05287290119503796,
+            0.03583275559636201
+          ],
+          "error_real": -2.1963381510502787e-16,
+          "error_imag": -2.1258066070251616e-16,
+          "absolute": 3.0566247732148587e-16,
+          "relative": 4.785607321925211e-15,
+          "absolute_over_input_l1": 5.51720385744213e-18,
+          "component_ulp": [
+            -31.652568571678845,
+            -30.63610189843282
+          ]
+        },
+        "max_absolute": 8.326672684688674e-15,
+        "max_absolute_bin": 0,
+        "rms": 1.2995345464302512e-15,
+        "relative_l2": 2.1476040860760495e-16,
+        "max_absolute_over_input_l1": 1.5029633685558408e-16
+      },
+      "czt": {
+        "bin_75": {
+          "value": [
+            0.05287290119503976,
+            0.03583275559636492
+          ],
+          "error_real": 1.5844785999108515e-15,
+          "error_imag": 2.6948158850346127e-15,
+          "absolute": 3.1261166145571625e-15,
+          "relative": 4.894407285746749e-14,
+          "absolute_over_input_l1": 5.642636543349228e-17,
+          "component_ulp": [
+            228.34743142832116,
+            388.3638981015672
+          ]
+        },
+        "max_absolute": 7.831803129075799e-15,
+        "max_absolute_bin": 15,
+        "rms": 3.3835437943649357e-15,
+        "relative_l2": 5.591627016115963e-16,
+        "max_absolute_over_input_l1": 1.413639476232401e-16
+      },
+      "zoom_fft": {
+        "bin_75": {
+          "value": [
+            0.052872901194948224,
+            0.0358327555963762
+          ],
+          "error_real": -8.99534097804333e-14,
+          "error_imag": 1.3977457372787766e-14,
+          "absolute": 9.103288002548669e-14,
+          "relative": 1.4252571038600475e-12,
+          "absolute_over_input_l1": 1.6431423354016553e-15,
+          "component_ulp": [
+            -12963.652568571679,
+            2014.3638981015672
+          ]
+        },
+        "max_absolute": 3.8554974219525533e-13,
+        "max_absolute_bin": 110,
+        "rms": 1.0149754718955126e-13,
+        "relative_l2": 1.6773432277714075e-14,
+        "max_absolute_over_input_l1": 6.959167980040309e-15
+      }
+    }
+  },
+  "ci": {
+    "numpy": "2.5.5",
+    "precision_delta": 1.2710471884205525e-79,
+    "version": "2.0.0.dev0+git20261204.e6d9afb",
+    "file": "/home/albert/pr26979-evidence/install-ci/lib/python3.12/site-packages/scipy/__init__.py",
+    "extension": "/home/albert/pr26979-evidence/install-ci/lib/python3.12/site-packages/scipy/fft/_duccfft/pyduccfft.cpython-312-x86_64-linux-gnu.so",
+    "czt_nfft": 224,
+    "zoom_nfft": 224,
+    "czt_vs_fft_max_relative_bin": 75,
+    "czt_vs_fft_violations": [],
+    "outputs": {
+      "fft": {
+        "bin_75": {
+          "value": [
+            0.05287290119504107,
+            0.0358327555963629
+          ],
+          "error_real": 2.8889906538454105e-15,
+          "error_imag": 6.75597758997609e-16,
+          "absolute": 2.9669343319272715e-15,
+          "relative": 4.6451834019551e-14,
+          "absolute_over_input_l1": 5.3553127241293855e-17,
+          "component_ulp": [
+            416.34743142832116,
+            97.36389810156717
+          ]
+        },
+        "max_absolute": 8.326672684688674e-15,
+        "max_absolute_bin": 0,
+        "rms": 1.4630105241385574e-15,
+        "relative_l2": 2.4177636433314055e-16,
+        "max_absolute_over_input_l1": 1.5029633685558408e-16
+      },
+      "czt": {
+        "bin_75": {
+          "value": [
+            0.05287290119503795,
+            0.03583275559636439
+          ],
+          "error_real": -2.2657270900893507e-16,
+          "error_imag": 2.1674599483376633e-15,
+          "absolute": 2.179270020010268e-15,
+          "relative": 3.411976064449749e-14,
+          "absolute_over_input_l1": 3.933579635344882e-17,
+          "component_ulp": [
+            -32.65256857167884,
+            312.3638981015672
+          ]
+        },
+        "max_absolute": 8.214991579602499e-15,
+        "max_absolute_bin": 55,
+        "rms": 3.503790131596519e-15,
+        "relative_l2": 5.790345492576324e-16,
+        "max_absolute_over_input_l1": 1.4828049431846828e-16
+      },
+      "zoom_fft": {
+        "bin_75": {
+          "value": [
+            0.05287290119494921,
+            0.035832755596376345
+          ],
+          "error_real": -8.896808684607848e-14,
+          "error_imag": 1.4123174144769818e-14,
+          "absolute": 9.00820988042289e-14,
+          "relative": 1.4103711891286339e-12,
+          "absolute_over_input_l1": 1.6259807463591447e-15,
+          "component_ulp": [
+            -12821.652568571679,
+            2035.3638981015672
+          ]
+        },
+        "max_absolute": 3.8451663385955403e-13,
+        "max_absolute_bin": 110,
+        "rms": 1.0154704316511754e-13,
+        "relative_l2": 1.678161195709716e-14,
+        "max_absolute_over_input_l1": 6.940520387621263e-15
+      }
+    }
+  },
+  "ci-base-numpy20": {
+    "numpy": "2.0.0",
+    "precision_delta": 1.2710471884205525e-79,
+    "version": "2.0.0.dev0+git20261204.5d9605d",
+    "file": "/home/albert/pr26979-evidence/install-ci-base/lib/python3.12/site-packages/scipy/__init__.py",
+    "extension": "/home/albert/pr26979-evidence/install-ci-base/lib/python3.12/site-packages/scipy/fft/_duccfft/pyduccfft.cpython-312-x86_64-linux-gnu.so",
+    "czt_nfft": 224,
+    "zoom_nfft": 224,
+    "czt_vs_fft_max_relative_bin": 75,
+    "czt_vs_fft_violations": [],
+    "outputs": {
+      "fft": {
+        "bin_75": {
+          "value": [
+            0.05287290119503796,
+            0.03583275559636201
+          ],
+          "error_real": -2.1963381510502787e-16,
+          "error_imag": -2.1258066070251616e-16,
+          "absolute": 3.0566247732148587e-16,
+          "relative": 4.785607321925211e-15,
+          "absolute_over_input_l1": 5.51720385744213e-18,
+          "component_ulp": [
+            -31.652568571678845,
+            -30.63610189843282
+          ]
+        },
+        "max_absolute": 8.326672684688674e-15,
+        "max_absolute_bin": 0,
+        "rms": 1.2995345464302512e-15,
+        "relative_l2": 2.1476040860760495e-16,
+        "max_absolute_over_input_l1": 1.5029633685558408e-16
+      },
+      "czt": {
+        "bin_75": {
+          "value": [
+            0.05287290119503976,
+            0.03583275559636492
+          ],
+          "error_real": 1.5844785999108515e-15,
+          "error_imag": 2.6948158850346127e-15,
+          "absolute": 3.1261166145571625e-15,
+          "relative": 4.894407285746749e-14,
+          "absolute_over_input_l1": 5.642636543349228e-17,
+          "component_ulp": [
+            228.34743142832116,
+            388.3638981015672
+          ]
+        },
+        "max_absolute": 7.831803129075799e-15,
+        "max_absolute_bin": 15,
+        "rms": 3.3835437943649357e-15,
+        "relative_l2": 5.591627016115963e-16,
+        "max_absolute_over_input_l1": 1.413639476232401e-16
+      },
+      "zoom_fft": {
+        "bin_75": {
+          "value": [
+            0.052872901194948224,
+            0.0358327555963762
+          ],
+          "error_real": -8.99534097804333e-14,
+          "error_imag": 1.3977457372787766e-14,
+          "absolute": 9.103288002548669e-14,
+          "relative": 1.4252571038600475e-12,
+          "absolute_over_input_l1": 1.6431423354016553e-15,
+          "component_ulp": [
+            -12963.652568571679,
+            2014.3638981015672
+          ]
+        },
+        "max_absolute": 3.8554974219525533e-13,
+        "max_absolute_bin": 110,
+        "rms": 1.0149754718955126e-13,
+        "relative_l2": 1.6773432277714075e-14,
+        "max_absolute_over_input_l1": 6.959167980040309e-15
+      }
+    }
+  },
+  "ci-numpy20": {
+    "numpy": "2.0.0",
+    "precision_delta": 1.2710471884205525e-79,
+    "version": "2.0.0.dev0+git20261204.e6d9afb",
+    "file": "/home/albert/pr26979-evidence/install-ci/lib/python3.12/site-packages/scipy/__init__.py",
+    "extension": "/home/albert/pr26979-evidence/install-ci/lib/python3.12/site-packages/scipy/fft/_duccfft/pyduccfft.cpython-312-x86_64-linux-gnu.so",
+    "czt_nfft": 224,
+    "zoom_nfft": 224,
+    "czt_vs_fft_max_relative_bin": 75,
+    "czt_vs_fft_violations": [],
+    "outputs": {
+      "fft": {
+        "bin_75": {
+          "value": [
+            0.05287290119504107,
+            0.0358327555963629
+          ],
+          "error_real": 2.8889906538454105e-15,
+          "error_imag": 6.75597758997609e-16,
+          "absolute": 2.9669343319272715e-15,
+          "relative": 4.6451834019551e-14,
+          "absolute_over_input_l1": 5.3553127241293855e-17,
+          "component_ulp": [
+            416.34743142832116,
+            97.36389810156717
+          ]
+        },
+        "max_absolute": 8.326672684688674e-15,
+        "max_absolute_bin": 0,
+        "rms": 1.4630105241385574e-15,
+        "relative_l2": 2.4177636433314055e-16,
+        "max_absolute_over_input_l1": 1.5029633685558408e-16
+      },
+      "czt": {
+        "bin_75": {
+          "value": [
+            0.05287290119503795,
+            0.03583275559636439
+          ],
+          "error_real": -2.2657270900893507e-16,
+          "error_imag": 2.1674599483376633e-15,
+          "absolute": 2.179270020010268e-15,
+          "relative": 3.411976064449749e-14,
+          "absolute_over_input_l1": 3.933579635344882e-17,
+          "component_ulp": [
+            -32.65256857167884,
+            312.3638981015672
+          ]
+        },
+        "max_absolute": 8.214991579602499e-15,
+        "max_absolute_bin": 55,
+        "rms": 3.503790131596519e-15,
+        "relative_l2": 5.790345492576324e-16,
+        "max_absolute_over_input_l1": 1.4828049431846828e-16
+      },
+      "zoom_fft": {
+        "bin_75": {
+          "value": [
+            0.05287290119494921,
+            0.035832755596376345
+          ],
+          "error_real": -8.896808684607848e-14,
+          "error_imag": 1.4123174144769818e-14,
+          "absolute": 9.00820988042289e-14,
+          "relative": 1.4103711891286339e-12,
+          "absolute_over_input_l1": 1.6259807463591447e-15,
+          "component_ulp": [
+            -12821.652568571679,
+            2035.3638981015672
+          ]
+        },
+        "max_absolute": 3.8451663385955403e-13,
+        "max_absolute_bin": 110,
+        "rms": 1.0154704316511754e-13,
+        "relative_l2": 1.678161195709716e-14,
+        "max_absolute_over_input_l1": 6.940520387621263e-15
+      }
+    }
+  },
+  "standalone": {
+    "old": {
+      "library": "/home/albert/pr26979-evidence/bridge-old.so",
+      "bin_75": {
+        "value": [
+          0.05287290119503796,
+          0.03583275559636201
+        ],
+        "error_real": -2.1963381510502787e-16,
+        "error_imag": -2.1258066070251616e-16,
+        "absolute": 3.0566247732148587e-16,
+        "relative": 4.785607321925211e-15,
+        "absolute_over_input_l1": 5.51720385744213e-18,
+        "component_ulp": [
+          -31.652568571678845,
+          -30.63610189843282
+        ]
+      },
+      "max_absolute": 8.326672684688674e-15,
+      "max_absolute_bin": 0,
+      "rms": 1.2995345464302512e-15,
+      "relative_l2": 2.1476040860760495e-16,
+      "max_absolute_over_input_l1": 1.5029633685558408e-16
+    },
+    "new": {
+      "library": "/home/albert/pr26979-evidence/bridge-new.so",
+      "bin_75": {
+        "value": [
+          0.05287290119504107,
+          0.0358327555963629
+        ],
+        "error_real": 2.8889906538454105e-15,
+        "error_imag": 6.75597758997609e-16,
+        "absolute": 2.9669343319272715e-15,
+        "relative": 4.6451834019551e-14,
+        "absolute_over_input_l1": 5.3553127241293855e-17,
+        "component_ulp": [
+          416.34743142832116,
+          97.36389810156717
+        ]
+      },
+      "max_absolute": 8.326672684688674e-15,
+      "max_absolute_bin": 0,
+      "rms": 1.4630105241385574e-15,
+      "relative_l2": 2.4177636433314055e-16,
+      "max_absolute_over_input_l1": 1.5029633685558408e-16
+    }
+  },
+  "stage_mix": {
+    "nfft": 224,
+    "exact_convolution_of_rounded_chirps_and_input": {
+      "value": [
+        0.052872901195038235,
+        0.03583275559636294
+      ],
+      "error_real": 5.792194105126128e-17,
+      "error_imag": 7.172311224210524e-16,
+      "absolute": 7.195661430504555e-16,
+      "relative": 1.126589378247405e-14,
+      "absolute_over_input_l1": 1.2988159799369873e-17,
+      "component_ulp": [
+        8.347431428321157,
+        103.36389810156717
+      ]
+    },
+    "kernel_fft_max_delta": 9.930136612989092e-15,
+    "modulated_input_fft_max_delta": 4.1317602818954125e-15,
+    "outputs": {
+      "old/old/old": {
+        "value": [
+          0.05287290119503976,
+          0.03583275559636492
+        ],
+        "error_real": 1.5844785999108515e-15,
+        "error_imag": 2.6948158850346127e-15,
+        "absolute": 3.1261166145571625e-15,
+        "relative": 4.894407285746749e-14,
+        "absolute_over_input_l1": 5.642636543349228e-17,
+        "component_ulp": [
+          228.34743142832116,
+          388.3638981015672
+        ]
+      },
+      "old/old/new": {
+        "value": [
+          0.05287290119503973,
+          0.035832755596365826
+        ],
+        "error_real": 1.5497841303913154e-15,
+        "error_imag": 3.6038109864464596e-15,
+        "absolute": 3.922917852421201e-15,
+        "relative": 6.141919859568703e-14,
+        "absolute_over_input_l1": 7.080861771935086e-17,
+        "component_ulp": [
+          223.34743142832116,
+          519.3638981015672
+        ]
+      },
+      "old/new/old": {
+        "value": [
+          0.052872901195038194,
+          0.035832755596365284
+        ],
+        "error_real": 1.628857762781791e-17,
+        "error_imag": 3.0625772619416958e-15,
+        "absolute": 3.0626205777280723e-15,
+        "relative": 4.7949946586473065e-14,
+        "absolute_over_input_l1": 5.528026277020303e-17,
+        "component_ulp": [
+          2.3474314283211566,
+          441.3638981015672
+        ]
+      },
+      "old/new/new": {
+        "value": [
+          0.052872901195037826,
+          0.03583275559636491
+        ],
+        "error_real": -3.514727992792652e-16,
+        "error_imag": 2.6878769911307055e-15,
+        "absolute": 2.7107592752000417e-15,
+        "relative": 4.244102694270127e-14,
+        "absolute_over_input_l1": 4.8929170700925344e-17,
+        "component_ulp": [
+          -50.65256857167884,
+          387.3638981015672
+        ]
+      },
+      "new/old/old": {
+        "value": [
+          0.052872901195039575,
+          0.03583275559636473
+        ],
+        "error_real": 1.3971284645053564e-15,
+        "error_imag": 2.5074657496291175e-15,
+        "absolute": 2.8704272211456967e-15,
+        "relative": 4.494086957268369e-14,
+        "absolute_over_input_l1": 5.181117510984304e-17,
+        "component_ulp": [
+          201.34743142832116,
+          361.3638981015672
+        ]
+      },
+      "new/old/new": {
+        "value": [
+          0.052872901195038936,
+          0.03583275559636527
+        ],
+        "error_real": 7.587502253458914e-16,
+        "error_imag": 3.0486994741338813e-15,
+        "absolute": 3.1416986469180403e-15,
+        "relative": 4.9188033087097713e-14,
+        "absolute_over_input_l1": 5.670762092092263e-17,
+        "component_ulp": [
+          109.34743142832116,
+          439.3638981015672
+        ]
+      },
+      "new/new/old": {
+        "value": [
+          0.05287290119503794,
+          0.035832755596364244
+        ],
+        "error_real": -2.4045049681674953e-16,
+        "error_imag": 2.0217431763556115e-15,
+        "absolute": 2.0359916288039838e-15,
+        "relative": 3.187652122551807e-14,
+        "absolute_over_input_l1": 3.6749623200700355e-17,
+        "component_ulp": [
+          -34.65256857167884,
+          291.3638981015672
+        ]
+      },
+      "new/new/new": {
+        "value": [
+          0.05287290119503795,
+          0.03583275559636439
+        ],
+        "error_real": -2.2657270900893507e-16,
+        "error_imag": 2.1674599483376633e-15,
+        "absolute": 2.179270020010268e-15,
+        "relative": 3.411976064449749e-14,
+        "absolute_over_input_l1": 3.933579635344882e-17,
+        "component_ulp": [
+          -32.65256857167884,
+          312.3638981015672
+        ]
+      }
+    }
+  },
+  "diagnostics": {
+    "grouped": {
+      "fft": {
+        "library": "/home/albert/pr26979-evidence/bridge-grouped.so",
+        "bin_75": {
+          "value": [
+            0.05287290119504062,
+            0.0358327555963624
+          ],
+          "error_real": 2.444901443995348e-15,
+          "error_imag": 1.7599739791628863e-16,
+          "absolute": 2.4512278871871218e-15,
+          "relative": 3.837767143492747e-14,
+          "absolute_over_input_l1": 4.424463242321525e-17,
+          "component_ulp": [
+            352.34743142832116,
+            25.36389810156718
+          ]
+        },
+        "max_absolute": 8.326672684688674e-15,
+        "max_absolute_bin": 0,
+        "rms": 1.3853862078116905e-15,
+        "relative_l2": 2.2894820986965418e-16,
+        "max_absolute_over_input_l1": 1.5029633685558408e-16
+      },
+      "czt_bin75": {
+        "value": [
+          0.05287290119503795,
+          0.03583275559636439
+        ],
+        "error_real": -2.2657270900893507e-16,
+        "error_imag": 2.1674599483376633e-15,
+        "absolute": 2.179270020010268e-15,
+        "relative": 3.411976064449749e-14,
+        "absolute_over_input_l1": 3.933579635344882e-17,
+        "component_ulp": [
+          -32.65256857167884,
+          312.3638981015672
+        ]
+      }
+    },
+    "old-roots": {
+      "fft": {
+        "library": "/home/albert/pr26979-evidence/bridge-old-roots.so",
+        "bin_75": {
+          "value": [
+            0.05287290119504107,
+            0.0358327555963629
+          ],
+          "error_real": 2.8889906538454105e-15,
+          "error_imag": 6.75597758997609e-16,
+          "absolute": 2.9669343319272715e-15,
+          "relative": 4.6451834019551e-14,
+          "absolute_over_input_l1": 5.3553127241293855e-17,
+          "component_ulp": [
+            416.34743142832116,
+            97.36389810156717
+          ]
+        },
+        "max_absolute": 8.326672684688674e-15,
+        "max_absolute_bin": 0,
+        "rms": 1.4630105241385574e-15,
+        "relative_l2": 2.4177636433314055e-16,
+        "max_absolute_over_input_l1": 1.5029633685558408e-16
+      },
+      "czt_bin75": {
+        "value": [
+          0.05287290119503795,
+          0.03583275559636439
+        ],
+        "error_real": -2.2657270900893507e-16,
+        "error_imag": 2.1674599483376633e-15,
+        "absolute": 2.179270020010268e-15,
+        "relative": 3.411976064449749e-14,
+        "absolute_over_input_l1": 3.933579635344882e-17,
+        "component_ulp": [
+          -32.65256857167884,
+          312.3638981015672
+        ]
+      }
+    },
+    "haswell-off": {
+      "fft": {
+        "library": "/home/albert/pr26979-evidence/bridge-haswell-off.so",
+        "bin_75": {
+          "value": [
+            0.05287290119504107,
+            0.0358327555963629
+          ],
+          "error_real": 2.8889906538454105e-15,
+          "error_imag": 6.75597758997609e-16,
+          "absolute": 2.9669343319272715e-15,
+          "relative": 4.6451834019551e-14,
+          "absolute_over_input_l1": 5.3553127241293855e-17,
+          "component_ulp": [
+            416.34743142832116,
+            97.36389810156717
+          ]
+        },
+        "max_absolute": 8.326672684688674e-15,
+        "max_absolute_bin": 0,
+        "rms": 1.4630105241385574e-15,
+        "relative_l2": 2.4177636433314055e-16,
+        "max_absolute_over_input_l1": 1.5029633685558408e-16
+      },
+      "czt_bin75": {
+        "value": [
+          0.05287290119503867,
+          0.035832755596362904
+        ],
+        "error_real": 4.950722569974167e-16,
+        "error_imag": 6.825366529015163e-16,
+        "absolute": 8.43180183710766e-16,
+        "relative": 1.3201258120487155e-14,
+        "absolute_over_input_l1": 1.5219391672975883e-17,
+        "component_ulp": [
+          71.34743142832116,
+          98.36389810156717
+        ]
+      }
+    },
+    "haswell-fast": {
+      "fft": {
+        "library": "/home/albert/pr26979-evidence/bridge-haswell-fast.so",
+        "bin_75": {
+          "value": [
+            0.052872901195042114,
+            0.03583275559636365
+          ],
+          "error_real": 3.9367636333354016e-15,
+          "error_imag": 1.4249983006195897e-15,
+          "absolute": 4.18673238475077e-15,
+          "relative": 6.554961319092959e-14,
+          "absolute_over_input_l1": 7.557046669791269e-17,
+          "component_ulp": [
+            567.3474314283211,
+            205.36389810156717
+          ]
+        },
+        "max_absolute": 8.326672684688674e-15,
+        "max_absolute_bin": 0,
+        "rms": 1.4084794009938861e-15,
+        "relative_l2": 2.327645790592892e-16,
+        "max_absolute_over_input_l1": 1.5029633685558408e-16
+      },
+      "czt_bin75": {
+        "value": [
+          0.05287290119503911,
+          0.035832755596363376
+        ],
+        "error_real": 9.32222572943572e-16,
+        "error_imag": 1.1543814383672078e-15,
+        "absolute": 1.4837908985946358e-15,
+        "relative": 2.323098553262082e-14,
+        "absolute_over_input_l1": 2.678240699055018e-17,
+        "component_ulp": [
+          134.34743142832116,
+          166.36389810156717
+        ]
+      }
+    }
+  },
+  "pre_accuracy_comparison": {
+    "ducc_revision": "edf9a527dbc26c2358a6ee3cfbc5c77a73e6f758",
+    "bin75": {
+      "value": [
+        0.05287290119504107,
+        0.0358327555963629
+      ],
+      "error_real": 2.8889906538454105e-15,
+      "error_imag": 6.75597758997609e-16,
+      "absolute": 2.9669343319272715e-15,
+      "relative": 4.6451834019551e-14,
+      "absolute_over_input_l1": 5.3553127241293855e-17,
+      "component_ulp": [
+        416.34743142832116,
+        97.36389810156717
+      ]
+    },
+    "fft_identical_all_bins": true,
+    "czt_bin75_equal": true
+  }
+}

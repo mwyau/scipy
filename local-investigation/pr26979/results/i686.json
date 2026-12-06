@@ -1,0 +1,768 @@
+{
+  "old-default": {
+    "command": [
+      "c++",
+      "-Iscipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p",
+      "-Iscipy/fft/_duccfft",
+      "-I../scipy/fft/_duccfft",
+      "-Isubprojects/duccfft",
+      "-I../subprojects/duccfft",
+      "-I/opt/python/cp312-cp312/include/python3.12",
+      "-I/scipy/test/lib/python3.12/site-packages/pybind11/include",
+      "-I/opt/_internal/cpython-3.12.16/include/python3.12",
+      "-fvisibility=hidden",
+      "-fvisibility-inlines-hidden",
+      "-fdiagnostics-color=always",
+      "-D_GLIBCXX_ASSERTIONS=1",
+      "-D_FILE_OFFSET_BITS=64",
+      "-Wall",
+      "-Winvalid-pch",
+      "-std=c++17",
+      "-O2",
+      "-g",
+      "-Wno-psabi",
+      "-fPIC",
+      "-pthread",
+      "-MD",
+      "-MQ",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o",
+      "-MF",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o.d",
+      "-o",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o",
+      "-c",
+      "scipy/fft/_duccfft/pyduccfft.cxx"
+    ],
+    "returncode": 0,
+    "wall_seconds": 104.27660538186319,
+    "user_seconds": 91.091356,
+    "system_seconds": 13.079689,
+    "max_rss_kib": 1255176,
+    "object_bytes": 30115692,
+    "cc1plus_limits": [
+      "Max data size             unlimited            unlimited            bytes",
+      "Max address space         unlimited            unlimited            bytes"
+    ],
+    "cc1plus": {
+      "name": "cc1plus",
+      "VmPeak": 1490000,
+      "VmSize": 1490000,
+      "VmHWM": 1257496,
+      "VmRSS": 1257496,
+      "VmSwap": 58080,
+      "mapped_at_kib": 1490000
+    },
+    "largest_sampled_address_gap_kib": 2402772,
+    "compiler_log": [],
+    "shared_library": {
+      "linked": {
+        "bytes": 22136268,
+        "sha256": "3d7d1af19ff54f8f788b06d57d211fb26c8c55f2bb1e2e1b3c8b45759da1a558"
+      },
+      "stripped_linked": {
+        "bytes": 1960324,
+        "sha256": "a20d3a89ca54b1f73cd3071854687e5396c2c372f5d61ab7fe02c976e4e0b2a6"
+      }
+    },
+    "runtime": {
+      "numpy": "2.0.0",
+      "extension": "/evidence/i686/old-default/pyduccfft.cpython-312-i386-linux-gnu.so",
+      "accuracy": {
+        "37/float64/forward": {
+          "max_error_over_scaled_input_l1": 5.5417779964190074e-17,
+          "output_sha256": "40f5ec9997ab70690f8ebb085a4aeda02cae2debbf86934a551cc297b40ce0f1"
+        },
+        "37/float64/inverse": {
+          "max_error_over_scaled_input_l1": 5.724687628500081e-17,
+          "output_sha256": "cf0c1ec38f9a1129ceb68ac02258604601079aa7060d6593ef051f0d4fbc7914"
+        },
+        "37/float32/forward": {
+          "max_error_over_scaled_input_l1": 2.8001008110082857e-08,
+          "output_sha256": "32f48a999d969a9d216980641188e64d5406cdf6ed5d7164e8727ad837d9ee80"
+        },
+        "37/float32/inverse": {
+          "max_error_over_scaled_input_l1": 3.0489968601349234e-08,
+          "output_sha256": "3267c89e55986050bc4e94aa2a7dbb24decaa62f749aecb75d474e8b3ebd5fa6"
+        },
+        "37/complex128/forward": {
+          "max_error_over_scaled_input_l1": 6.552567867475333e-17,
+          "output_sha256": "99c67b109ac8d706a4a0102435492bf32d0bd1c121e67c9637003cda2a4421a6"
+        },
+        "37/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 6.979981960626969e-17,
+          "output_sha256": "186c3723e7f203e76b32f0bf79e4f07b4c63ee05fb30f8bdd7f7655b8745143c"
+        },
+        "111/float64/forward": {
+          "max_error_over_scaled_input_l1": 1.5029633685558408e-16,
+          "output_sha256": "c65228de76c8cd4e010f06f5d126626fd0cccf47b56734257c3eb1a14c84834e"
+        },
+        "111/float64/inverse": {
+          "max_error_over_scaled_input_l1": 1.8937338443803594e-16,
+          "output_sha256": "01fd02ef25d5cc965f75fcec5bcf610ea12a35c4e916c7639cb505c7f050d037"
+        },
+        "111/float32/forward": {
+          "max_error_over_scaled_input_l1": 9.625192587029409e-08,
+          "output_sha256": "59fe947aa82c12ad121c95c5a19b6fea477befd59be61d77b29306b9b1b29ae3"
+        },
+        "111/float32/inverse": {
+          "max_error_over_scaled_input_l1": 5.234512615593441e-08,
+          "output_sha256": "2157027c8d98b31d5b0082fb9d1b1c0c15e8d0dc8f753223d30f5d70bd8b5bc6"
+        },
+        "111/complex128/forward": {
+          "max_error_over_scaled_input_l1": 5.269421211979573e-17,
+          "output_sha256": "41ce93d23f02c1cba709c277e2b767c413c422da2ae1d3f03f7380b279e6cc6a"
+        },
+        "111/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 7.148756750480521e-17,
+          "output_sha256": "a23cd48dc5316a4368b2d404a9cd8544e1e701ef3e728e51108e29d33a8b16e3"
+        },
+        "146/float64/forward": {
+          "max_error_over_scaled_input_l1": 4.1341715650309366e-17,
+          "output_sha256": "01490a28c196c63810b8401d649a3fe4b7e96581c3ec64c6a18f45c20281a759"
+        },
+        "146/float64/inverse": {
+          "max_error_over_scaled_input_l1": 4.973483238977189e-17,
+          "output_sha256": "eece3bd72e0654c67753ca2d3f1980d7707d3dad7a67819df779ad80923a41be"
+        },
+        "146/float32/forward": {
+          "max_error_over_scaled_input_l1": 2.1300636931180747e-08,
+          "output_sha256": "1780d59e4747f7775a202a09e6cd400468f2565faec417464c188f02b1d916be"
+        },
+        "146/float32/inverse": {
+          "max_error_over_scaled_input_l1": 2.3478500480671207e-08,
+          "output_sha256": "260b6263f371631f41c225c45bb8c0252b320d625f6d5e2409f2d68b9e506d92"
+        },
+        "146/complex128/forward": {
+          "max_error_over_scaled_input_l1": 4.5169377473686654e-17,
+          "output_sha256": "21ec63f76492bb7fe8b7d04fd7edeec821e11af76d281d5f102facf7612d4200"
+        },
+        "146/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 6.402396197014846e-17,
+          "output_sha256": "fed26a127271d4b052ded5264f8e83623dcc2247fc5eb4dd8632363dd16b023b"
+        },
+        "224/float64/forward": {
+          "max_error_over_scaled_input_l1": 3.7755820971550377e-17,
+          "output_sha256": "5ac64f6fd1cbeab0989fd98853b2f86686b0c8d296a41c9593b5940d71f1f8ea"
+        },
+        "224/float64/inverse": {
+          "max_error_over_scaled_input_l1": 3.2692046482714894e-17,
+          "output_sha256": "a86dd9a1c0b1de2e004d47d44e882ec6dd679d5faa1c12623d6f682e22572018"
+        },
+        "224/float32/forward": {
+          "max_error_over_scaled_input_l1": 1.7822003861054747e-08,
+          "output_sha256": "0d0af09a8b9afd35975f7722feba4789f4b7585683e3ea2c6bba7d1ef37abae7"
+        },
+        "224/float32/inverse": {
+          "max_error_over_scaled_input_l1": 1.563254990977391e-08,
+          "output_sha256": "855d3664d93a415506ca47baae1f546483387fa593dc78a6973134aacd4cb643"
+        },
+        "224/complex128/forward": {
+          "max_error_over_scaled_input_l1": 2.8944436891555624e-17,
+          "output_sha256": "066527554c29c1b0f181290d567636b565be97f8cb9b02cc92ea70edcb5c5b8b"
+        },
+        "224/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 3.329399644676682e-17,
+          "output_sha256": "46e7859bc275281a2e23708c3ebd866a401ce7b2e58c1265d08a8a3260f5e94c"
+        }
+      },
+      "seconds_per_fft": {
+        "111": [
+          3.861897508613765e-06,
+          3.877401235513389e-06,
+          3.862891986500472e-06,
+          3.86224576504901e-06,
+          3.8565877475775776e-06,
+          3.88059695251286e-06,
+          3.871836001053452e-06
+        ],
+        "146": [
+          6.987817760091275e-06,
+          6.988381268456578e-06,
+          7.00230454094708e-06,
+          6.955189979635179e-06,
+          6.965834763832391e-06,
+          6.90544827375561e-06,
+          6.927168520633131e-06
+        ],
+        "224": [
+          3.946934535633773e-06,
+          3.92976775765419e-06,
+          3.923270793166011e-06,
+          3.90834576683119e-06,
+          3.924691001884639e-06,
+          3.905978985130787e-06,
+          3.919669019524008e-06
+        ],
+        "4096": [
+          6.0586733976379036e-05,
+          6.04751932551153e-05,
+          6.074978451943025e-05,
+          6.0464371053967624e-05,
+          6.0579011973459276e-05,
+          6.0402103466913106e-05,
+          6.0599845484830436e-05
+        ]
+      },
+      "median_us_per_fft": {
+        "111": 3.8628919865004723,
+        "146": 6.96583476383239,
+        "224": 3.923270793166011,
+        "4096": 60.579011973459274
+      }
+    }
+  },
+  "new-default": {
+    "command": [
+      "c++",
+      "-Iscipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p",
+      "-Iscipy/fft/_duccfft",
+      "-I../scipy/fft/_duccfft",
+      "-Isubprojects/duccfft",
+      "-I../subprojects/duccfft",
+      "-I/opt/python/cp312-cp312/include/python3.12",
+      "-I/scipy/test/lib/python3.12/site-packages/pybind11/include",
+      "-I/opt/_internal/cpython-3.12.16/include/python3.12",
+      "-fvisibility=hidden",
+      "-fvisibility-inlines-hidden",
+      "-fdiagnostics-color=always",
+      "-D_GLIBCXX_ASSERTIONS=1",
+      "-D_FILE_OFFSET_BITS=64",
+      "-Wall",
+      "-Winvalid-pch",
+      "-std=c++17",
+      "-O2",
+      "-g",
+      "-Wno-psabi",
+      "-fPIC",
+      "-pthread",
+      "-MD",
+      "-MQ",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o",
+      "-MF",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o.d",
+      "-o",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o",
+      "-c",
+      "scipy/fft/_duccfft/pyduccfft.cxx"
+    ],
+    "returncode": 1,
+    "wall_seconds": 199.0490460791625,
+    "user_seconds": 195.025302,
+    "system_seconds": 3.761613,
+    "max_rss_kib": 3619444,
+    "object_bytes": null,
+    "cc1plus_limits": [
+      "Max data size             unlimited            unlimited            bytes",
+      "Max address space         unlimited            unlimited            bytes"
+    ],
+    "cc1plus": {
+      "name": "cc1plus",
+      "VmPeak": 4137904,
+      "VmSize": 4137904,
+      "VmHWM": 3621724,
+      "VmRSS": 3621724,
+      "VmSwap": 60120,
+      "mapped_at_kib": 4137904
+    },
+    "largest_sampled_address_gap_kib": 29956,
+    "compiler_log": [
+      "virtual memory exhausted: Cannot allocate memory"
+    ],
+    "shared_library": {}
+  },
+  "new-g1": {
+    "command": [
+      "c++",
+      "-Iscipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p",
+      "-Iscipy/fft/_duccfft",
+      "-I../scipy/fft/_duccfft",
+      "-Isubprojects/duccfft",
+      "-I../subprojects/duccfft",
+      "-I/opt/python/cp312-cp312/include/python3.12",
+      "-I/scipy/test/lib/python3.12/site-packages/pybind11/include",
+      "-I/opt/_internal/cpython-3.12.16/include/python3.12",
+      "-fvisibility=hidden",
+      "-fvisibility-inlines-hidden",
+      "-fdiagnostics-color=always",
+      "-D_GLIBCXX_ASSERTIONS=1",
+      "-D_FILE_OFFSET_BITS=64",
+      "-Wall",
+      "-Winvalid-pch",
+      "-std=c++17",
+      "-O2",
+      "-g",
+      "-Wno-psabi",
+      "-fPIC",
+      "-pthread",
+      "-MD",
+      "-MQ",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o",
+      "-MF",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o.d",
+      "-o",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o",
+      "-c",
+      "scipy/fft/_duccfft/pyduccfft.cxx",
+      "-g1"
+    ],
+    "returncode": 0,
+    "wall_seconds": 192.02517540892586,
+    "user_seconds": 186.921774,
+    "system_seconds": 4.825925,
+    "max_rss_kib": 1889060,
+    "object_bytes": 30487440,
+    "cc1plus_limits": [
+      "Max data size             unlimited            unlimited            bytes",
+      "Max address space         unlimited            unlimited            bytes"
+    ],
+    "cc1plus": {
+      "name": "cc1plus",
+      "VmPeak": 2235168,
+      "VmSize": 2235168,
+      "VmHWM": 1891160,
+      "VmRSS": 1891160,
+      "VmSwap": 83376,
+      "mapped_at_kib": 2235168
+    },
+    "largest_sampled_address_gap_kib": 1432020,
+    "compiler_log": [],
+    "shared_library": {
+      "linked": {
+        "bytes": 24212980,
+        "sha256": "62b8c801d95cfc35ff3e74ba0623013475180e0f8418db6f3531602783b74ffb"
+      },
+      "stripped_linked": {
+        "bytes": 4402364,
+        "sha256": "f9ea9124c0a2f004cdcb1b3f948f63ad590e7a8a4aebd4b60739ad9efa2e2f79"
+      },
+      "stripped_linked_without_build_id": {
+        "bytes": 4402308,
+        "sha256": "35efc434921094775184441128a538dcc73952ffc13606f94efba2369a720a0d"
+      }
+    },
+    "runtime": {
+      "numpy": "2.0.0",
+      "extension": "/evidence/i686/new-g1/pyduccfft.cpython-312-i386-linux-gnu.so",
+      "accuracy": {
+        "37/float64/forward": {
+          "max_error_over_scaled_input_l1": 8.124242945685765e-17,
+          "output_sha256": "f18bb27cb13d88b5a4d49c3737719e8c7b62a66dc0c1a279b8390d7275f4b6ba"
+        },
+        "37/float64/inverse": {
+          "max_error_over_scaled_input_l1": 6.645703788833547e-17,
+          "output_sha256": "d8d00ae9ef0a91d3ab11abf910df0e2b44eb6147b4712a150f9a9e6258b739e9"
+        },
+        "37/float32/forward": {
+          "max_error_over_scaled_input_l1": 2.8431043602461156e-08,
+          "output_sha256": "2e8b02d940e7a9b614777ab7d0f7e72c11330e743aff3e32fbd01c41d06a272d"
+        },
+        "37/float32/inverse": {
+          "max_error_over_scaled_input_l1": 2.8712234317651663e-08,
+          "output_sha256": "3a1241860e060c73a0fba733345c462916b45e0253806af5920c85aba390fc78"
+        },
+        "37/complex128/forward": {
+          "max_error_over_scaled_input_l1": 2.299738625359489e-16,
+          "output_sha256": "c4eb6204c49ac407bca59c9beb99b3e5341d8ae8f68bb4b9cfe99758a4bf9719"
+        },
+        "37/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 1.281892911711241e-16,
+          "output_sha256": "0424f95a54f501ac37eee565ac632109cad6290e3d29506e265675018aee36a0"
+        },
+        "111/float64/forward": {
+          "max_error_over_scaled_input_l1": 1.5029633685558408e-16,
+          "output_sha256": "f6e5242f86eb47fd909603bcf4b79def698c6654ee51da559c6b8848acc5f49c"
+        },
+        "111/float64/inverse": {
+          "max_error_over_scaled_input_l1": 1.8937338443803594e-16,
+          "output_sha256": "e4f9e34078f1de493538155ab35fc64de33d971694f45b2e79886e201202a177"
+        },
+        "111/float32/forward": {
+          "max_error_over_scaled_input_l1": 9.625192587029409e-08,
+          "output_sha256": "a7e19a4f76e8d540e8bf0f4204b31ec224765456e7abe4c5c7812559103e7f57"
+        },
+        "111/float32/inverse": {
+          "max_error_over_scaled_input_l1": 5.234512615593441e-08,
+          "output_sha256": "91e6f43a27ec49106339d912f041630c5b48768b73e089363da8157e30133e80"
+        },
+        "111/complex128/forward": {
+          "max_error_over_scaled_input_l1": 5.59607186081784e-17,
+          "output_sha256": "9e22c7e84a3a6a07f030b9fa7cf84b8e418c7b0e591e73905ed4ab6deff61cb2"
+        },
+        "111/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 7.148756750480521e-17,
+          "output_sha256": "82530483aef8017811bba645ef6ad0a63cfa7552499a51c7d8318ef0598bd165"
+        },
+        "146/float64/forward": {
+          "max_error_over_scaled_input_l1": 1.0187756071219906e-16,
+          "output_sha256": "0b9bfd458c5f090ebae953cc064cb7c2a9dfe6d721dfad9e03cb2ea15e94ba4a"
+        },
+        "146/float64/inverse": {
+          "max_error_over_scaled_input_l1": 1.111645766928112e-16,
+          "output_sha256": "2626440a1ab7a24665d4cfcda5947ccaf26a917ad8af8694ffea9a8b09b28e26"
+        },
+        "146/float32/forward": {
+          "max_error_over_scaled_input_l1": 5.0243389318666914e-08,
+          "output_sha256": "93aecf85151ca5aff81f21c98c04086c80a91bd5c224960c687b7f77226fc1cf"
+        },
+        "146/float32/inverse": {
+          "max_error_over_scaled_input_l1": 5.7913096055375164e-08,
+          "output_sha256": "ed4ea96ee2b4e9af4dccee8912883847918aaf4408618bb00afeb268cbf53706"
+        },
+        "146/complex128/forward": {
+          "max_error_over_scaled_input_l1": 1.0318645009523693e-16,
+          "output_sha256": "74606e58fd281a3257549a43d6092215eb5d0b26d9530e357c060d838917219a"
+        },
+        "146/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 9.65405094142904e-17,
+          "output_sha256": "f03c3d09ebd58352f65dc038b451c9d9618f328c33f8f9172731f2fdc412a4ee"
+        },
+        "224/float64/forward": {
+          "max_error_over_scaled_input_l1": 5.676950461044503e-17,
+          "output_sha256": "6debb5c5932880bd5b2b68bc2ad1017e7faa125ffbf32edf1adf3946f0ea3d36"
+        },
+        "224/float64/inverse": {
+          "max_error_over_scaled_input_l1": 7.114889582095222e-17,
+          "output_sha256": "4c1d6f520979b4d83f94216bc8ef31d2230943f101bd836151be0b5da5536a56"
+        },
+        "224/float32/forward": {
+          "max_error_over_scaled_input_l1": 2.0945468505921338e-08,
+          "output_sha256": "da912d09cccca3a5252de88509e1482bfea0cf698903aa3a86ebdf5dff6d4c2b"
+        },
+        "224/float32/inverse": {
+          "max_error_over_scaled_input_l1": 2.32194808235125e-08,
+          "output_sha256": "3e553a57c8535288efddf60647b86420108a23ac42b4ed9c2d5638f359506591"
+        },
+        "224/complex128/forward": {
+          "max_error_over_scaled_input_l1": 3.708259033611585e-17,
+          "output_sha256": "8b1f3332f9bd0575e078d9b8c7d8bb71d2c0684363939c0686952e288dde8c63"
+        },
+        "224/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 3.426447338420104e-17,
+          "output_sha256": "5a9c1716a76438607bc89f17618106a82ec0a6e0aedf0e078cb1a541ab31118d"
+        }
+      },
+      "seconds_per_fft": {
+        "111": [
+          3.4902697661891578e-06,
+          3.5064195399172603e-06,
+          3.4607702400535346e-06,
+          3.4772557555697858e-06,
+          3.495599492453039e-06,
+          3.496986988466233e-06,
+          3.508380788844079e-06
+        ],
+        "146": [
+          2.7145764906890692e-06,
+          2.7223934885114432e-06,
+          2.7257719775661828e-06,
+          2.729862288106233e-06,
+          2.705211751163006e-06,
+          4.046024463605136e-06,
+          4.367242276202887e-06
+        ],
+        "224": [
+          3.9992459933273495e-06,
+          3.953917243052274e-06,
+          4.012029501609505e-06,
+          4.044611996505409e-06,
+          4.032171505969018e-06,
+          3.997442778199911e-06,
+          4.249209247063845e-06
+        ],
+        "4096": [
+          2.2259927005507053e-05,
+          1.5960318502038718e-05,
+          1.6289891267661005e-05,
+          1.6334669024217875e-05,
+          1.638165075564757e-05,
+          1.6383859503548594e-05,
+          1.6253514215350152e-05
+        ]
+      },
+      "median_us_per_fft": {
+        "111": 3.4955994924530387,
+        "146": 2.7257719775661826,
+        "224": 4.012029501609504,
+        "4096": 16.334669024217874
+      }
+    }
+  },
+  "new-g0": {
+    "command": [
+      "c++",
+      "-Iscipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p",
+      "-Iscipy/fft/_duccfft",
+      "-I../scipy/fft/_duccfft",
+      "-Isubprojects/duccfft",
+      "-I../subprojects/duccfft",
+      "-I/opt/python/cp312-cp312/include/python3.12",
+      "-I/scipy/test/lib/python3.12/site-packages/pybind11/include",
+      "-I/opt/_internal/cpython-3.12.16/include/python3.12",
+      "-fvisibility=hidden",
+      "-fvisibility-inlines-hidden",
+      "-fdiagnostics-color=always",
+      "-D_GLIBCXX_ASSERTIONS=1",
+      "-D_FILE_OFFSET_BITS=64",
+      "-Wall",
+      "-Winvalid-pch",
+      "-std=c++17",
+      "-O2",
+      "-g",
+      "-Wno-psabi",
+      "-fPIC",
+      "-pthread",
+      "-MD",
+      "-MQ",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o",
+      "-MF",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o.d",
+      "-o",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o",
+      "-c",
+      "scipy/fft/_duccfft/pyduccfft.cxx",
+      "-g0"
+    ],
+    "returncode": 0,
+    "wall_seconds": 189.39386671292596,
+    "user_seconds": 186.519742,
+    "system_seconds": 2.663023,
+    "max_rss_kib": 1719076,
+    "object_bytes": 4986648,
+    "cc1plus_limits": [
+      "Max data size             unlimited            unlimited            bytes",
+      "Max address space         unlimited            unlimited            bytes"
+    ],
+    "cc1plus": {
+      "name": "cc1plus",
+      "VmPeak": 2140020,
+      "VmSize": 2140020,
+      "VmHWM": 1720788,
+      "VmRSS": 1720788,
+      "VmSwap": 59728,
+      "mapped_at_kib": 2140020
+    },
+    "largest_sampled_address_gap_kib": 1702944,
+    "compiler_log": [],
+    "shared_library": {
+      "linked": {
+        "bytes": 5307876,
+        "sha256": "d42afad4d813b95c38350bb41f64f37d3e0493495e60d48cf85dd844b03a4b38"
+      },
+      "stripped_linked": {
+        "bytes": 4402364,
+        "sha256": "bf15dac4ffbdbc1462b068cca81ae6f9fc0f21cd260b4ad815b81bf8150e7daf"
+      },
+      "stripped_linked_without_build_id": {
+        "bytes": 4402308,
+        "sha256": "35efc434921094775184441128a538dcc73952ffc13606f94efba2369a720a0d"
+      }
+    },
+    "runtime": {
+      "numpy": "2.0.0",
+      "extension": "/evidence/i686/new-g0/pyduccfft.cpython-312-i386-linux-gnu.so",
+      "accuracy": {
+        "37/float64/forward": {
+          "max_error_over_scaled_input_l1": 8.124242945685765e-17,
+          "output_sha256": "f18bb27cb13d88b5a4d49c3737719e8c7b62a66dc0c1a279b8390d7275f4b6ba"
+        },
+        "37/float64/inverse": {
+          "max_error_over_scaled_input_l1": 6.645703788833547e-17,
+          "output_sha256": "d8d00ae9ef0a91d3ab11abf910df0e2b44eb6147b4712a150f9a9e6258b739e9"
+        },
+        "37/float32/forward": {
+          "max_error_over_scaled_input_l1": 2.8431043602461156e-08,
+          "output_sha256": "2e8b02d940e7a9b614777ab7d0f7e72c11330e743aff3e32fbd01c41d06a272d"
+        },
+        "37/float32/inverse": {
+          "max_error_over_scaled_input_l1": 2.8712234317651663e-08,
+          "output_sha256": "3a1241860e060c73a0fba733345c462916b45e0253806af5920c85aba390fc78"
+        },
+        "37/complex128/forward": {
+          "max_error_over_scaled_input_l1": 2.299738625359489e-16,
+          "output_sha256": "c4eb6204c49ac407bca59c9beb99b3e5341d8ae8f68bb4b9cfe99758a4bf9719"
+        },
+        "37/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 1.281892911711241e-16,
+          "output_sha256": "0424f95a54f501ac37eee565ac632109cad6290e3d29506e265675018aee36a0"
+        },
+        "111/float64/forward": {
+          "max_error_over_scaled_input_l1": 1.5029633685558408e-16,
+          "output_sha256": "f6e5242f86eb47fd909603bcf4b79def698c6654ee51da559c6b8848acc5f49c"
+        },
+        "111/float64/inverse": {
+          "max_error_over_scaled_input_l1": 1.8937338443803594e-16,
+          "output_sha256": "e4f9e34078f1de493538155ab35fc64de33d971694f45b2e79886e201202a177"
+        },
+        "111/float32/forward": {
+          "max_error_over_scaled_input_l1": 9.625192587029409e-08,
+          "output_sha256": "a7e19a4f76e8d540e8bf0f4204b31ec224765456e7abe4c5c7812559103e7f57"
+        },
+        "111/float32/inverse": {
+          "max_error_over_scaled_input_l1": 5.234512615593441e-08,
+          "output_sha256": "91e6f43a27ec49106339d912f041630c5b48768b73e089363da8157e30133e80"
+        },
+        "111/complex128/forward": {
+          "max_error_over_scaled_input_l1": 5.59607186081784e-17,
+          "output_sha256": "9e22c7e84a3a6a07f030b9fa7cf84b8e418c7b0e591e73905ed4ab6deff61cb2"
+        },
+        "111/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 7.148756750480521e-17,
+          "output_sha256": "82530483aef8017811bba645ef6ad0a63cfa7552499a51c7d8318ef0598bd165"
+        },
+        "146/float64/forward": {
+          "max_error_over_scaled_input_l1": 1.0187756071219906e-16,
+          "output_sha256": "0b9bfd458c5f090ebae953cc064cb7c2a9dfe6d721dfad9e03cb2ea15e94ba4a"
+        },
+        "146/float64/inverse": {
+          "max_error_over_scaled_input_l1": 1.111645766928112e-16,
+          "output_sha256": "2626440a1ab7a24665d4cfcda5947ccaf26a917ad8af8694ffea9a8b09b28e26"
+        },
+        "146/float32/forward": {
+          "max_error_over_scaled_input_l1": 5.0243389318666914e-08,
+          "output_sha256": "93aecf85151ca5aff81f21c98c04086c80a91bd5c224960c687b7f77226fc1cf"
+        },
+        "146/float32/inverse": {
+          "max_error_over_scaled_input_l1": 5.7913096055375164e-08,
+          "output_sha256": "ed4ea96ee2b4e9af4dccee8912883847918aaf4408618bb00afeb268cbf53706"
+        },
+        "146/complex128/forward": {
+          "max_error_over_scaled_input_l1": 1.0318645009523693e-16,
+          "output_sha256": "74606e58fd281a3257549a43d6092215eb5d0b26d9530e357c060d838917219a"
+        },
+        "146/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 9.65405094142904e-17,
+          "output_sha256": "f03c3d09ebd58352f65dc038b451c9d9618f328c33f8f9172731f2fdc412a4ee"
+        },
+        "224/float64/forward": {
+          "max_error_over_scaled_input_l1": 5.676950461044503e-17,
+          "output_sha256": "6debb5c5932880bd5b2b68bc2ad1017e7faa125ffbf32edf1adf3946f0ea3d36"
+        },
+        "224/float64/inverse": {
+          "max_error_over_scaled_input_l1": 7.114889582095222e-17,
+          "output_sha256": "4c1d6f520979b4d83f94216bc8ef31d2230943f101bd836151be0b5da5536a56"
+        },
+        "224/float32/forward": {
+          "max_error_over_scaled_input_l1": 2.0945468505921338e-08,
+          "output_sha256": "da912d09cccca3a5252de88509e1482bfea0cf698903aa3a86ebdf5dff6d4c2b"
+        },
+        "224/float32/inverse": {
+          "max_error_over_scaled_input_l1": 2.32194808235125e-08,
+          "output_sha256": "3e553a57c8535288efddf60647b86420108a23ac42b4ed9c2d5638f359506591"
+        },
+        "224/complex128/forward": {
+          "max_error_over_scaled_input_l1": 3.708259033611585e-17,
+          "output_sha256": "8b1f3332f9bd0575e078d9b8c7d8bb71d2c0684363939c0686952e288dde8c63"
+        },
+        "224/complex128/inverse": {
+          "max_error_over_scaled_input_l1": 3.426447338420104e-17,
+          "output_sha256": "5a9c1716a76438607bc89f17618106a82ec0a6e0aedf0e078cb1a541ab31118d"
+        }
+      },
+      "seconds_per_fft": {
+        "111": [
+          3.5258829593658447e-06,
+          3.5203552688471974e-06,
+          3.536449745297432e-06,
+          3.5526924766600133e-06,
+          3.5412212600931526e-06,
+          3.5211665090173483e-06,
+          3.493929049000144e-06
+        ],
+        "146": [
+          2.682557504158467e-06,
+          2.676218282431364e-06,
+          2.7098102727904917e-06,
+          2.6980434777215123e-06,
+          2.6832687435671686e-06,
+          2.676714269910008e-06,
+          2.6968864840455353e-06
+        ],
+        "224": [
+          2.4953722604550422e-06,
+          2.481764706317335e-06,
+          2.482160518411547e-06,
+          2.5098365149460733e-06,
+          2.51117127481848e-06,
+          2.5093379663303493e-06,
+          2.5219865492545067e-06
+        ],
+        "4096": [
+          1.6118532745167612e-05,
+          1.685307000298053e-05,
+          1.7027859983500094e-05,
+          1.6892377519980074e-05,
+          1.7127806728240102e-05,
+          1.687440671958029e-05,
+          1.6727701236959546e-05
+        ]
+      },
+      "median_us_per_fft": {
+        "111": 3.5258829593658447,
+        "146": 2.6832687435671687,
+        "224": 2.5093379663303494,
+        "4096": 16.874406719580293
+      }
+    }
+  },
+  "new-no-var-tracking-assignments": {
+    "command": [
+      "c++",
+      "-Iscipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p",
+      "-Iscipy/fft/_duccfft",
+      "-I../scipy/fft/_duccfft",
+      "-Isubprojects/duccfft",
+      "-I../subprojects/duccfft",
+      "-I/opt/python/cp312-cp312/include/python3.12",
+      "-I/scipy/test/lib/python3.12/site-packages/pybind11/include",
+      "-I/opt/_internal/cpython-3.12.16/include/python3.12",
+      "-fvisibility=hidden",
+      "-fvisibility-inlines-hidden",
+      "-fdiagnostics-color=always",
+      "-D_GLIBCXX_ASSERTIONS=1",
+      "-D_FILE_OFFSET_BITS=64",
+      "-Wall",
+      "-Winvalid-pch",
+      "-std=c++17",
+      "-O2",
+      "-g",
+      "-Wno-psabi",
+      "-fPIC",
+      "-pthread",
+      "-MD",
+      "-MQ",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o",
+      "-MF",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o.d",
+      "-o",
+      "scipy/fft/_duccfft/pyduccfft.cpython-312-i386-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o",
+      "-c",
+      "scipy/fft/_duccfft/pyduccfft.cxx",
+      "-fno-var-tracking-assignments"
+    ],
+    "returncode": 0,
+    "wall_seconds": 146.64681195490994,
+    "user_seconds": 139.256738,
+    "system_seconds": 7.269407,
+    "max_rss_kib": 3225028,
+    "object_bytes": 80538496,
+    "cc1plus_limits": [
+      "Max data size             unlimited            unlimited            bytes",
+      "Max address space         unlimited            unlimited            bytes"
+    ],
+    "cc1plus": {
+      "name": "cc1plus",
+      "VmPeak": 3451932,
+      "VmSize": 3451932,
+      "VmHWM": 3228088,
+      "VmRSS": 3228088,
+      "VmSwap": 0,
+      "mapped_at_kib": 3451932
+    },
+    "largest_sampled_address_gap_kib": 315912,
+    "compiler_log": [],
+    "shared_library": {}
+  },
+  "strace_failed_allocation": [
+    "mmap2(NULL, 33554432, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = -1 ENOMEM (Cannot allocate memory)"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "directory": "/home/albert/pr26979-evidence/native-ci-base",
+  "command": "c++ -Iscipy/fft/_duccfft/pyduccfft.cpython-312-x86_64-linux-gnu.so.p -Iscipy/fft/_duccfft -I../../scipy-pr26979-ci-base/scipy/fft/_duccfft -Isubprojects/duccfft -I../../scipy-pr26979-ci-base/subprojects/duccfft -I/home/albert/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/include/python3.12 -I/home/albert/.local/share/uv/python/cpython-3.12-linux-x86_64-gnu/include/python3.12 -I/home/albert/pr26979-evidence/venv/lib/python3.12/site-packages/pybind11/include -I/home/albert/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/pkgconfig/../../include/python3.12 -fvisibility=hidden -fvisibility-inlines-hidden -fdiagnostics-color=always -D_GLIBCXX_ASSERTIONS=1 -D_FILE_OFFSET_BITS=64 -Wall -Winvalid-pch -std=c++17 -O2 -g -Wno-psabi -fPIC -pthread -MD -MQ scipy/fft/_duccfft/pyduccfft.cpython-312-x86_64-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o -MF scipy/fft/_duccfft/pyduccfft.cpython-312-x86_64-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o.d -o scipy/fft/_duccfft/pyduccfft.cpython-312-x86_64-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o -c scipy/fft/_duccfft/pyduccfft.cxx",
+  "file": "scipy/fft/_duccfft/pyduccfft.cxx",
+  "output": "scipy/fft/_duccfft/pyduccfft.cpython-312-x86_64-linux-gnu.so.p/meson-generated_.._pyduccfft.cxx.o"
+}

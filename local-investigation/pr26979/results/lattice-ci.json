@@ -1,0 +1,471 @@
+{
+  "installed_ducc": {
+    "lower": [
+      0.7411062282100094,
+      -8.25889377178999,
+      -15.25889377178999
+    ],
+    "pvalue": [
+      0.036559978773191615,
+      0.8964881519236767,
+      0.4091617426043017
+    ],
+    "pre_interval_rng": "4778743ee0a5f4c1a78459e2f55f8518831ced6842c6849b1dde102dcb79b214",
+    "post_interval_rng": "6e5d92f1f452afff5b46563b77c052ab5cf8685df3fd538093173be1809f1a2b",
+    "matlab_orthant_test": {
+      "value": 0.2522107274881444,
+      "closed_form": 0.25227721118469465,
+      "matlab_reference": 0.2523,
+      "lattice_calls": [
+        {
+          "generator": [
+            1,
+            81,
+            115
+          ],
+          "prime": 293,
+          "count": 1
+        }
+      ]
+    },
+    "calls": [
+      {
+        "dimensions": 3,
+        "requested": 300,
+        "prime": 293,
+        "generator": [
+          1,
+          81,
+          115
+        ],
+        "number_of_calls": 21,
+        "arithmetic": [
+          {
+            "forward_length": 146,
+            "chosen_index": 44,
+            "chosen_generator": 81,
+            "exact_minimizer_indices": [
+              44,
+              102
+            ],
+            "exact_minimizer_generators": [
+              81,
+              123
+            ],
+            "floating_cost_at_exact_minima": [
+              -0.09624431275040125,
+              -0.09624431275040116
+            ],
+            "exact_next_cost_gap": 6.694824951994249e-05,
+            "exact_argmin": true
+          },
+          {
+            "forward_length": 146,
+            "chosen_index": 88,
+            "chosen_generator": 115,
+            "exact_minimizer_indices": [
+              88,
+              102
+            ],
+            "exact_minimizer_generators": [
+              115,
+              123
+            ],
+            "floating_cost_at_exact_minima": [
+              -0.1106414442051683,
+              -0.11064144420516818
+            ],
+            "exact_next_cost_gap": 0.00028358246757001374,
+            "exact_argmin": true
+          }
+        ]
+      }
+    ]
+  },
+  "old_ducc": {
+    "lower": [
+      0.7501090635096048,
+      -8.249890936490395,
+      -15.249890936490395
+    ],
+    "pvalue": [
+      0.03659780280731906,
+      0.8964792049625828,
+      0.4091472194052853
+    ],
+    "pre_interval_rng": "4778743ee0a5f4c1a78459e2f55f8518831ced6842c6849b1dde102dcb79b214",
+    "post_interval_rng": "6e5d92f1f452afff5b46563b77c052ab5cf8685df3fd538093173be1809f1a2b",
+    "matlab_orthant_test": {
+      "value": 0.25225621054765623,
+      "closed_form": 0.25227721118469465,
+      "matlab_reference": 0.2523,
+      "lattice_calls": [
+        {
+          "generator": [
+            1,
+            123,
+            81
+          ],
+          "prime": 293,
+          "count": 1
+        }
+      ]
+    },
+    "calls": [
+      {
+        "dimensions": 3,
+        "requested": 300,
+        "prime": 293,
+        "generator": [
+          1,
+          123,
+          81
+        ],
+        "number_of_calls": 21,
+        "arithmetic": [
+          {
+            "forward_length": 146,
+            "chosen_index": 102,
+            "chosen_generator": 123,
+            "exact_minimizer_indices": [
+              44,
+              102
+            ],
+            "exact_minimizer_generators": [
+              81,
+              123
+            ],
+            "floating_cost_at_exact_minima": [
+              -0.09624431275040084,
+              -0.096244312750401
+            ],
+            "exact_next_cost_gap": 6.694824951994249e-05,
+            "exact_argmin": true
+          },
+          {
+            "forward_length": 146,
+            "chosen_index": 44,
+            "chosen_generator": 81,
+            "exact_minimizer_indices": [
+              44,
+              58
+            ],
+            "exact_minimizer_generators": [
+              81,
+              107
+            ],
+            "floating_cost_at_exact_minima": [
+              -0.11064144420516778,
+              -0.11064144420516765
+            ],
+            "exact_next_cost_gap": 0.00028358246757001374,
+            "exact_argmin": true
+          }
+        ]
+      }
+    ]
+  },
+  "new_ducc": {
+    "lower": [
+      0.7411062282100094,
+      -8.25889377178999,
+      -15.25889377178999
+    ],
+    "pvalue": [
+      0.036559978773191615,
+      0.8964881519236767,
+      0.4091617426043017
+    ],
+    "pre_interval_rng": "4778743ee0a5f4c1a78459e2f55f8518831ced6842c6849b1dde102dcb79b214",
+    "post_interval_rng": "6e5d92f1f452afff5b46563b77c052ab5cf8685df3fd538093173be1809f1a2b",
+    "matlab_orthant_test": {
+      "value": 0.2522107274881444,
+      "closed_form": 0.25227721118469465,
+      "matlab_reference": 0.2523,
+      "lattice_calls": [
+        {
+          "generator": [
+            1,
+            81,
+            115
+          ],
+          "prime": 293,
+          "count": 1
+        }
+      ]
+    },
+    "calls": [
+      {
+        "dimensions": 3,
+        "requested": 300,
+        "prime": 293,
+        "generator": [
+          1,
+          81,
+          115
+        ],
+        "number_of_calls": 21,
+        "arithmetic": [
+          {
+            "forward_length": 146,
+            "chosen_index": 44,
+            "chosen_generator": 81,
+            "exact_minimizer_indices": [
+              44,
+              102
+            ],
+            "exact_minimizer_generators": [
+              81,
+              123
+            ],
+            "floating_cost_at_exact_minima": [
+              -0.09624431275040125,
+              -0.09624431275040116
+            ],
+            "exact_next_cost_gap": 6.694824951994249e-05,
+            "exact_argmin": true
+          },
+          {
+            "forward_length": 146,
+            "chosen_index": 88,
+            "chosen_generator": 115,
+            "exact_minimizer_indices": [
+              88,
+              102
+            ],
+            "exact_minimizer_generators": [
+              115,
+              123
+            ],
+            "floating_cost_at_exact_minima": [
+              -0.1106414442051683,
+              -0.11064144420516818
+            ],
+            "exact_next_cost_gap": 0.00028358246757001374,
+            "exact_argmin": true
+          }
+        ]
+      }
+    ]
+  },
+  "old_forward_new_inverse": {
+    "lower": [
+      0.7501090635096048,
+      -8.249890936490395,
+      -15.249890936490395
+    ],
+    "pvalue": [
+      0.03659780280731906,
+      0.8964792049625828,
+      0.4091472194052853
+    ],
+    "pre_interval_rng": "4778743ee0a5f4c1a78459e2f55f8518831ced6842c6849b1dde102dcb79b214",
+    "post_interval_rng": "6e5d92f1f452afff5b46563b77c052ab5cf8685df3fd538093173be1809f1a2b",
+    "matlab_orthant_test": {
+      "value": 0.25225621054765623,
+      "closed_form": 0.25227721118469465,
+      "matlab_reference": 0.2523,
+      "lattice_calls": [
+        {
+          "generator": [
+            1,
+            123,
+            81
+          ],
+          "prime": 293,
+          "count": 1
+        }
+      ]
+    },
+    "calls": [
+      {
+        "dimensions": 3,
+        "requested": 300,
+        "prime": 293,
+        "generator": [
+          1,
+          123,
+          81
+        ],
+        "number_of_calls": 21,
+        "arithmetic": [
+          {
+            "forward_length": 146,
+            "chosen_index": 102,
+            "chosen_generator": 123,
+            "exact_minimizer_indices": [
+              44,
+              102
+            ],
+            "exact_minimizer_generators": [
+              81,
+              123
+            ],
+            "floating_cost_at_exact_minima": [
+              -0.09624431275040086,
+              -0.09624431275040102
+            ],
+            "exact_next_cost_gap": 6.694824951994249e-05,
+            "exact_argmin": true
+          },
+          {
+            "forward_length": 146,
+            "chosen_index": 44,
+            "chosen_generator": 81,
+            "exact_minimizer_indices": [
+              44,
+              58
+            ],
+            "exact_minimizer_generators": [
+              81,
+              107
+            ],
+            "floating_cost_at_exact_minima": [
+              -0.11064144420516782,
+              -0.11064144420516762
+            ],
+            "exact_next_cost_gap": 0.00028358246757001374,
+            "exact_argmin": true
+          }
+        ]
+      }
+    ]
+  },
+  "new_forward_old_inverse": {
+    "lower": [
+      0.7472524682069626,
+      -8.252747531793037,
+      -15.252747531793037
+    ],
+    "pvalue": [
+      0.036596064031545694,
+      0.8964803457834918,
+      0.40915468365784
+    ],
+    "pre_interval_rng": "4778743ee0a5f4c1a78459e2f55f8518831ced6842c6849b1dde102dcb79b214",
+    "post_interval_rng": "6754a4cbd9f3883a243e867b99212332ba92f7a9db1193c516aceee55c96d5a8",
+    "matlab_orthant_test": {
+      "value": 0.25293925402140566,
+      "closed_form": 0.25227721118469465,
+      "matlab_reference": 0.2523,
+      "lattice_calls": [
+        {
+          "generator": [
+            1,
+            81,
+            123
+          ],
+          "prime": 293,
+          "count": 1
+        }
+      ]
+    },
+    "calls": [
+      {
+        "dimensions": 3,
+        "requested": 300,
+        "prime": 293,
+        "generator": [
+          1,
+          81,
+          123
+        ],
+        "number_of_calls": 22,
+        "arithmetic": [
+          {
+            "forward_length": 146,
+            "chosen_index": 44,
+            "chosen_generator": 81,
+            "exact_minimizer_indices": [
+              44,
+              102
+            ],
+            "exact_minimizer_generators": [
+              81,
+              123
+            ],
+            "floating_cost_at_exact_minima": [
+              -0.09624431275040125,
+              -0.09624431275040116
+            ],
+            "exact_next_cost_gap": 6.694824951994249e-05,
+            "exact_argmin": true
+          },
+          {
+            "forward_length": 146,
+            "chosen_index": 102,
+            "chosen_generator": 123,
+            "exact_minimizer_indices": [
+              88,
+              102
+            ],
+            "exact_minimizer_generators": [
+              115,
+              123
+            ],
+            "floating_cost_at_exact_minima": [
+              -0.11064144420516824,
+              -0.11064144420516826
+            ],
+            "exact_next_cost_gap": 0.00028358246757001374,
+            "exact_argmin": true
+          }
+        ]
+      }
+    ]
+  },
+  "fixed_lattices": [
+    {
+      "generator": [
+        1,
+        123,
+        81
+      ],
+      "lower": 0.7501090635096048,
+      "matlab_orthant_test": {
+        "value": 0.25225621054765623,
+        "closed_form": 0.25227721118469465,
+        "matlab_reference": 0.2523
+      }
+    },
+    {
+      "generator": [
+        1,
+        123,
+        107
+      ],
+      "lower": 0.7453788868649465,
+      "matlab_orthant_test": {
+        "value": 0.2521843997158529,
+        "closed_form": 0.25227721118469465,
+        "matlab_reference": 0.2523
+      }
+    },
+    {
+      "generator": [
+        1,
+        81,
+        115
+      ],
+      "lower": 0.7411062282100094,
+      "matlab_orthant_test": {
+        "value": 0.2522107274881444,
+        "closed_form": 0.25227721118469465,
+        "matlab_reference": 0.2523
+      }
+    },
+    {
+      "generator": [
+        1,
+        81,
+        123
+      ],
+      "lower": 0.7472524682069626,
+      "matlab_orthant_test": {
+        "value": 0.25293925402140566,
+        "closed_form": 0.25227721118469465,
+        "matlab_reference": 0.2523
+      }
+    }
+  ]
+}

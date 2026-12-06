@@ -1,0 +1,24 @@
+--- a/src/ducc0/fft/fft1d_impl.h
++++ b/src/ducc0/fft/fft1d_impl.h
+@@ -352,6 +352,21 @@
+   const size_t h=(n-1)/2;
+   for (size_t k=1; k<=h; ++k)
+     {
++    // Diagnostic only: use the old radix-37 real-edge summation grouping.
++    if constexpr (std::is_floating_point_v<C>)
++      if (n==37)
++        {
++        auto term_a = [&](size_t j) { return t[j]*cs[((j+1)*k)%n].r; };
++        auto term_b = [&](size_t j) { return t[h+j]*cs[((j+1)*k)%n].i; };
++        C a=(x0+term_a(0))+term_a(1), b=term_b(0)+term_b(1);
++        for (size_t j=2; j<h; j+=4)
++          {
++          a+=((term_a(j)+term_a(j+1))+term_a(j+2))+term_a(j+3);
++          b+=((term_b(j)+term_b(j+1))+term_b(j+2))+term_b(j+3);
++          }
++        f(k, a, b);
++        continue;
++        }
+     C a=x0+t[0]*cs[k].r, b=t[h]*cs[k].i;
+     for (size_t j=1, m=k; j<h; ++j)
+       { m+=k; m-=(m>=n) ? n : 0; a+=t[j]*cs[m].r; b+=t[h+j]*cs[m].i; }

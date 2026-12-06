@@ -1,0 +1,20 @@
+old
+real 111 ducc0::detail_fft::(anonymous namespace)::rfft_multipass<double>
+real 146 ducc0::detail_fft::(anonymous namespace)::rfft_multipass<double>
+complex 73 ducc0::detail_fft::(anonymous namespace)::cfftpg<double>
+complex 146 ducc0::detail_fft::(anonymous namespace)::cfft_multipass<double>
+complex 224 ducc0::detail_fft::(anonymous namespace)::cfft_multipass<double>
+
+new
+real 111 ducc0::detail_fft::(anonymous namespace)::rfft_multipass<double>
+real 146 ducc0::detail_fft::(anonymous namespace)::rfftp_complexify<double>
+complex 73 ducc0::detail_fft::(anonymous namespace)::cfftprader<double>
+complex 146 ducc0::detail_fft::(anonymous namespace)::cfftp_soa<2ul, double>
+complex 224 ducc0::detail_fft::(anonymous namespace)::cfftp_soa<2ul, double>
+
+haswell
+real 111 ducc0::detail_fft::(anonymous namespace)::rfft_multipass<double>
+real 146 ducc0::detail_fft::(anonymous namespace)::rfftp_complexify<double>
+complex 73 ducc0::detail_fft::(anonymous namespace)::cfftprader<double>
+complex 146 ducc0::detail_fft::(anonymous namespace)::cfftp_soa<2ul, double>
+complex 224 ducc0::detail_fft::(anonymous namespace)::cfftp_soa<4ul, double>
