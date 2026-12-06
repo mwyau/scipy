@@ -51,6 +51,29 @@ def assert_close(res, ref, *args, **kwargs):
     assert_equal(res.shape, ref.shape)
 
 
+@pytest.mark.parametrize("prefer_first", [True, False])
+def test_cbc_lattice_ties(monkeypatch, prefer_first):
+    from scipy.stats import _qmvnt
+
+    original_ifft = _qmvnt.ifft
+
+    def perturbed_ifft(x):
+        result = original_ifft(x)
+        cost = result.real
+        # For this prime and these two stages, the two lowest costs
+        # are mathematically equal. Perturb either one at roundoff scale.
+        candidates = np.argsort(cost)[:2]
+        index = candidates.min() if prefer_first else candidates.max()
+        cost[index] = cost.min() - 8 * np.spacing(abs(cost.min()))
+        return result
+
+    monkeypatch.setattr(_qmvnt, "ifft", perturbed_ifft)
+    q, n = _qmvnt._cbc_lattice(3, 300)
+    assert_equal(n, 293)
+    # First minimizing indices in the primitive-root ordering: 44, 88.
+    assert_equal(np.rint(q * n).astype(int), [1, 81, 115])
+
+
 class TestCovariance:
 
     def test_input_validation(self):

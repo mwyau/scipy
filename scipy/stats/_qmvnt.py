@@ -133,13 +133,21 @@ def _cbc_lattice(n_dim, n_qmc_samples):
     pn = perm / n_qmc_samples
     c = pn * pn - pn + 1.0 / 6
     fc = fft(c)
+    c_norm = np.linalg.norm(c)
+    eps = np.finfo(c.dtype).eps
     for s in range(1, n_dim):
         reordered = np.hstack([
             c[:w+1][::-1],
             c[w+1:m][::-1],
         ])
         q = q * (bt[s-1] + gm[s-1] * reordered)
-        w = ifft(fc * fft(q)).real.argmin()
+        cost = ifft(fc * fft(q)).real
+        # The circular convolution can have equal minima. Its roundoff
+        # scale depends on the input norms, not on the (possibly small)
+        # minimum cost. Allow for the FFT stages and accumulated products,
+        # then select the first indistinguishable minimum.
+        tol = eps * (s + np.log2(m) + 1) * c_norm * np.linalg.norm(q)
+        w = np.flatnonzero(cost <= cost.min() + tol)[0]
         z[s] = perm[w]
     q = z / n_qmc_samples
     return q, n_qmc_samples
